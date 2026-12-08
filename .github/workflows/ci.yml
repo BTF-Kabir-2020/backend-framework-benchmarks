@@ -1,0 +1,126 @@
+name: ci
+
+# Contract tests and lint only. No benchmark is run here: a shared CI runner
+# cannot produce a number that belongs in this repository, and a benchmark on a
+# noisy VM would be worse than no benchmark. See docs/methodology.md.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate docker-compose.yml
+        run: docker compose config --quiet
+
+      - name: Every adapter declares adapter.json with the required fields
+        run: |
+          set -e
+          required="framework version runtime databaseDriver validationFacility serialization buildCommand runCommand workerModel"
+          fail=0
+          for dir in adapters/*/; do
+            name=$(basename "$dir")
+            [ "$name" = "oha" ] && continue
+            f="$dir/adapter.json"
+            if [ ! -f "$f" ]; then
+              echo "MISSING $f"; fail=1; continue
+            fi
+            for key in $required; do
+              if ! jq -e --arg k "$key" 'has($k) and (.[$k] != null) and (.[$k] != "")' "$f" > /dev/null; then
+                echo "$f: missing or empty field '$key'"; fail=1
+              fi
+            done
+          done
+          exit $fail
+
+      - name: Every adapter.json parses and framework matches its directory
+        run: |
+          set -e
+          for dir in adapters/*/; do
+            name=$(basename "$dir")
+            [ "$name" = "oha" ] && continue
+            fw=$(jq -r '.framework' "$dir/adapter.json")
+            if [ "$fw" != "$name" ]; then
+              echo "$dir: framework '$fw' does not match directory '$name'"; exit 1
+            fi
+          done
+
+      - name: Shell scripts parse
+        run: |
+          set -e
+          for f in scripts/*.sh; do bash -n "$f"; echo "ok $f"; done
+
+      - name: PowerShell scripts parse (UTF-8 with BOM)
+        shell: pwsh
+        run: |
+          $fail = 0
+          foreach ($p in Get-ChildItem scripts/*.ps1) {
+            $bytes = [System.IO.File]::ReadAllBytes($p.FullName)
+            if (-not ($bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF)) {
+              Write-Host "$($p.Name): missing UTF-8 BOM"; $fail = 1
+            }
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($p.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Host "$($p.Name): $($_.Message)" }; $fail = 1
+            } else { Write-Host "ok $($p.Name)" }
+          }
+          exit $fail
+
+      - name: No secrets or scratch files tracked
+        run: |
+          set -e
+          if git ls-files | grep -E '(^|/)(\.env|session-.*\.json|build-.*\.log)$'; then
+            echo "tracked scratch or secret file"; exit 1
+          fi
+
+  contract:
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the harness pair and the database
+        run: docker compose build express node-native
+
+      - name: Start the database and the harness pair
+        run: docker compose up -d db express node-native
+
+      - name: Wait for PostgreSQL and make sure the fixture row exists
+        run: |
+          set -e
+          for i in $(seq 1 60); do
+            if docker compose exec -T db pg_isready -U bench -d bench; then break; fi
+            sleep 2
+          done
+          row=$(docker compose exec -T db psql -U bench -d bench -tAc "select count(*) from items where id = 42" || echo 0)
+          if [ "$row" != "1" ]; then
+            echo "seeding schema.sql"
+            docker compose exec -T db psql -U bench -d bench -v ON_ERROR_STOP=1 < workloads/db/engine/schema.sql
+          fi
+          docker compose exec -T db psql -U bench -d bench -tAc "select id, name from items where id = 42"
+
+      - name: Contract 17/17 on both harness adapters
+        run: |
+          set -e
+          for port in 18081 18082; do
+            for i in $(seq 1 30); do
+              if curl -fsS "http://localhost:$port/healthz" > /dev/null; then break; fi
+              sleep 2
+            done
+            echo "=== contract on :$port ==="
+            sh scripts/verify-contract.sh "http://localhost:$port" | tail -3
+          done
+
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs --tail 100
+
+      - name: Shut down
+        if: always()
+        run: docker compose down -v

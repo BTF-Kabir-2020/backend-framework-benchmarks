@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T083407Z-rocket-w3-items-42-c200",
+    "framework":  "rocket",
+    "workload":  "w3-items-42",
+    "concurrency":  200,
+    "repetitions":  5,
+    "medianRps":  20,
+    "meanRps":  20,
+    "minRps":  20,
+    "maxRps":  20,
+    "cvPercent":  0,
+    "stability":  "stable",
+    "medianP50ms":  0,
+    "medianP95ms":  0,
+    "medianP99ms":  0,
+    "maxErrorsPct":  100
+}

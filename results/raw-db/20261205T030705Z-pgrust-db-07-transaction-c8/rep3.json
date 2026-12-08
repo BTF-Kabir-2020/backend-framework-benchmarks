@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-07-transaction",
+  "kind": "tx",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 9154,
+  "failedOps": 0,
+  "requestsPerSec": 914.8,
+  "latencyMs": {
+    "max": 160.614,
+    "mean": 8.703,
+    "min": 2.587,
+    "p50": 7.109,
+    "p95": 14.426,
+    "p99": 77.624
+  },
+  "latencySamples": 9154,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T03:07:28Z",
+  "endedUtc": "2026-12-05T03:07:38Z"
+}

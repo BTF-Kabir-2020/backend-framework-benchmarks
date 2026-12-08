@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-02-range-query",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 137362,
+  "failedOps": 0,
+  "requestsPerSec": 13732.8,
+  "latencyMs": {
+    "max": 9.34,
+    "mean": 0.58,
+    "min": 0.079,
+    "p50": 0.526,
+    "p95": 0.98,
+    "p99": 1.704
+  },
+  "latencySamples": 137362,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T01:42:25Z",
+  "endedUtc": "2026-12-05T01:42:38Z"
+}

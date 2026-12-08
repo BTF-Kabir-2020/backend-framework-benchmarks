@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T014307Z-pgrust-db-03-aggregation-c8",
+    "engine":  "pgrust",
+    "workload":  "db-03-aggregation",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  188.3,
+    "meanRps":  189,
+    "minRps":  187.4,
+    "maxRps":  191.2,
+    "cvPercent":  1.05,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  41.633,
+    "medianP95ms":  50.229,
+    "medianP99ms":  66.238
+}

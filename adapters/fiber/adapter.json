@@ -1,0 +1,13 @@
+﻿{
+    "framework":  "fiber",
+    "version":  "2.52.16",
+    "runtime":  "go 1.26 (static binary, distroless base)",
+    "databaseDriver":  "pgx v5.13.0, pgxpool with max 64 connections",
+    "validationFacility":  "manual checks after fiber BodyParser (Fiber ships no validator)",
+    "buildCommand":  "go build -trimpath -ldflags=\"-s -w\"",
+    "runCommand":  "/adapter",
+    "serverBinding":  "0.0.0.0:$PORT (default 8080)",
+    "notes":  "fasthttp-based. No per-request access logger is installed, matching the contract\u0027s logging-off rule.",
+    "serialization":  "fiber c.JSON uses the default encoding/json encoder, which emits struct fields in declaration order.",
+    "workerModel":  "one Go process, fasthttp server, one goroutine per request; GOMAXPROCS = all logical CPUs."
+}

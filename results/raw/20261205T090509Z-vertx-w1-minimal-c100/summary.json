@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T090509Z-vertx-w1-minimal-c100",
+    "framework":  "vertx",
+    "workload":  "w1-minimal",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  20717.9,
+    "meanRps":  20370,
+    "minRps":  18010.9,
+    "maxRps":  22873,
+    "cvPercent":  8.97,
+    "stability":  "unstable",
+    "medianP50ms":  4.54,
+    "medianP95ms":  6.36,
+    "medianP99ms":  10.06,
+    "maxErrorsPct":  0
+}

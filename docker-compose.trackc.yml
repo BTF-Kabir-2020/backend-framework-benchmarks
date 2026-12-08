@@ -1,0 +1,30 @@
+# Track C override: the same frameworks, pointed at PGRust instead of PostgreSQL 17.
+#
+# Used as:
+#   docker compose -f docker-compose.yml -f docker-compose.trackc.yml up -d axum
+#
+# Only DATABASE_URL changes. The image, the pool settings, the worker model and
+# the workload stay exactly as measured in Track B, so a difference between the
+# two runs is attributable to the engine (or to the driver's interaction with
+# it), not to a re-tuned adapter.
+#
+# One adapter runs at a time: the same isolation rule as every database
+# measurement (docs/methodology.md section 9).
+services:
+  axum:
+    environment:
+      # axum reads DB_* variables, not DATABASE_URL (see src/main.rs env_or),
+      # so overriding only the URL would leave it on the default `db` host -
+      # which is exactly what invalidated the first Track C attempt.
+      DATABASE_URL: postgres://bench:bench@pgrust:5432/bench
+      DB_HOST: pgrust
+      DB_PORT: "5432"
+      DB_USER: bench
+      DB_PASSWORD: bench
+      DB_NAME: bench
+  gin:
+    environment:
+      DATABASE_URL: postgres://bench:bench@pgrust:5432/bench
+  laravel-rust:
+    environment:
+      DATABASE_URL: postgres://bench:bench@pgrust:5432/bench

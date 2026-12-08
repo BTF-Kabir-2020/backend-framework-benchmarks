@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T081216Z-echo-w3-items-42-c1",
+    "framework":  "echo",
+    "workload":  "w3-items-42",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  1783.6,
+    "meanRps":  1766.4,
+    "minRps":  1694.9,
+    "maxRps":  1798,
+    "cvPercent":  2.12,
+    "stability":  "stable",
+    "medianP50ms":  0.5,
+    "medianP95ms":  0.83,
+    "medianP99ms":  1.18,
+    "maxErrorsPct":  0
+}

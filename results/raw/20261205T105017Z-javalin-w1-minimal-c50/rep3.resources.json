@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "300.66%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.269GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.8GB / 3.87GB",
+        "PIDs":  "153",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "462.56%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "de91464d065e",
+        "MemPerc":  "0.16%",
+        "MemUsage":  "50.3MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "42.8MB / 42.3MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "857.98%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.269GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.88GB / 3.95GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "466.11%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "de91464d065e",
+        "MemPerc":  "0.36%",
+        "MemUsage":  "116.3MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "121MB / 120MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "855.54%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.269GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.96GB / 4.03GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    }
+]

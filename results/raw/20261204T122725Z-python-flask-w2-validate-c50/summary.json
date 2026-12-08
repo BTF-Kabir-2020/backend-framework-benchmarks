@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T122725Z-python-flask-w2-validate-c50",
+    "framework":  "python-flask",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2574.4,
+    "meanRps":  2597.2,
+    "minRps":  2538.9,
+    "maxRps":  2687.7,
+    "cvPercent":  2.01,
+    "stability":  "stable",
+    "medianP50ms":  17.18,
+    "medianP95ms":  29.05,
+    "medianP99ms":  38.33,
+    "maxErrorsPct":  0
+}

@@ -1,0 +1,79 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "477.87%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "17.74MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.57GB / 3.39GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "746.03%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "17.83MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.64GB / 3.45GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "735.43%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "18MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.7GB / 3.51GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "753.57%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "18.45MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.77GB / 3.58GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "759.60%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "18.65MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.84GB / 3.65GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "41.24%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "14.88MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.88GB / 3.68GB",
+        "PIDs":  "35"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.02%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.13MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "3.88GB / 3.68GB",
+        "PIDs":  "35"
+    }
+]

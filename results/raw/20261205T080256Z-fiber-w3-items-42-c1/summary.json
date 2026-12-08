@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T080256Z-fiber-w3-items-42-c1",
+    "framework":  "fiber",
+    "workload":  "w3-items-42",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  156.9,
+    "meanRps":  173,
+    "minRps":  94.4,
+    "maxRps":  248.1,
+    "cvPercent":  36.45,
+    "stability":  "unstable",
+    "medianP50ms":  4.37,
+    "medianP95ms":  10.95,
+    "medianP99ms":  11.77,
+    "maxErrorsPct":  0
+}

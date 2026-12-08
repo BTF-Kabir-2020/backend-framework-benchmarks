@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "axum",
+    "version":  "0.8",
+    "runtime":  "rust 1.98.1",
+    "databaseDriver":  "tokio-postgres 0.7 via deadpool-postgres 0.14",
+    "validationFacility":  "serde deserialization + explicit checks in handler",
+    "buildCommand":  "cargo build --release",
+    "runCommand":  "/usr/local/bin/adapter",
+    "notes":  "No ORM. Primary-key lookup is a parameterized tokio-postgres query. Pool size default (deadpool, 16 max).",
+    "serialization":  "serde_json::json! bodies; serde_json Map is a BTreeMap by default, so object keys serialize in sorted byte order (preserve_order not enabled). Verified by the 17/17 contract.",
+    "workerModel":  "single tokio multi-threaded runtime process, one async task per request; concurrency limited by the deadpool-postgres pool, whose max_size is left at the deadpool default."
+}

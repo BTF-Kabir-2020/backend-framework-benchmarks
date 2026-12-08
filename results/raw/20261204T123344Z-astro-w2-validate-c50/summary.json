@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T123344Z-astro-w2-validate-c50",
+    "framework":  "astro",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  1920.5,
+    "meanRps":  1923.2,
+    "minRps":  1891.2,
+    "maxRps":  1967.5,
+    "cvPercent":  1.3,
+    "stability":  "stable",
+    "medianP50ms":  24.6,
+    "medianP95ms":  35.46,
+    "medianP99ms":  43.85,
+    "maxErrorsPct":  0
+}

@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "72.41%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "81.65MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "790kB / 1.02MB",
+        "PIDs":  "34"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "105.15%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "80.91MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "887kB / 1.16MB",
+        "PIDs":  "34"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "104.00%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "80.92MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "984kB / 1.3MB",
+        "PIDs":  "34"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "104.46%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "80.84MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "1.08MB / 1.44MB",
+        "PIDs":  "34"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "105.02%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "81.02MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "1.18MB / 1.58MB",
+        "PIDs":  "34"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "33.16%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.25%",
+        "MemUsage":  "79.41MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "1.24MB / 1.66MB",
+        "PIDs":  "34"
+    }
+]

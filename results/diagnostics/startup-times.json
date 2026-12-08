@@ -1,0 +1,97 @@
+﻿[
+    {
+        "Framework":  "axum",
+        "StartupSeconds":  0.14,
+        "Ready":  true
+    },
+    {
+        "Framework":  "express",
+        "StartupSeconds":  0.25,
+        "Ready":  true
+    },
+    {
+        "Framework":  "node-native",
+        "StartupSeconds":  0.25,
+        "Ready":  true
+    },
+    {
+        "Framework":  "laravel-rust",
+        "StartupSeconds":  0.52,
+        "Ready":  true
+    },
+    {
+        "Framework":  "laravel-php",
+        "StartupSeconds":  0.55,
+        "Ready":  true
+    },
+    {
+        "Framework":  "gin",
+        "StartupSeconds":  0.24,
+        "Ready":  true
+    },
+    {
+        "Framework":  "fiber",
+        "StartupSeconds":  0.52,
+        "Ready":  true
+    },
+    {
+        "Framework":  "echo",
+        "StartupSeconds":  0.02,
+        "Ready":  true
+    },
+    {
+        "Framework":  "fastify",
+        "StartupSeconds":  0.25,
+        "Ready":  true
+    },
+    {
+        "Framework":  "rocket",
+        "StartupSeconds":  0.03,
+        "Ready":  true
+    },
+    {
+        "Framework":  "nextjs",
+        "StartupSeconds":  0.59,
+        "Ready":  true
+    },
+    {
+        "Framework":  "laravel-php-persistent",
+        "StartupSeconds":  0.71,
+        "Ready":  true
+    },
+    {
+        "Framework":  "spring-boot",
+        "StartupSeconds":  3.57,
+        "Ready":  true
+    },
+    {
+        "Framework":  "javalin",
+        "StartupSeconds":  1.16,
+        "Ready":  true
+    },
+    {
+        "Framework":  "vertx",
+        "StartupSeconds":  0.99,
+        "Ready":  true
+    },
+    {
+        "Framework":  "python-fastapi",
+        "StartupSeconds":  1.72,
+        "Ready":  true
+    },
+    {
+        "Framework":  "python-django",
+        "StartupSeconds":  0.97,
+        "Ready":  true
+    },
+    {
+        "Framework":  "python-flask",
+        "StartupSeconds":  0.97,
+        "Ready":  true
+    },
+    {
+        "Framework":  "astro",
+        "StartupSeconds":  0.27,
+        "Ready":  true
+    }
+]

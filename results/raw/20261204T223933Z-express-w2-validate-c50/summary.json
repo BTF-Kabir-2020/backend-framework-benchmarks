@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T223933Z-express-w2-validate-c50",
+    "framework":  "express",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2715.8,
+    "meanRps":  2523.2,
+    "minRps":  1827.9,
+    "maxRps":  2775.1,
+    "cvPercent":  14.18,
+    "stability":  "unstable",
+    "medianP50ms":  16.76,
+    "medianP95ms":  27.65,
+    "medianP99ms":  39.71,
+    "maxErrorsPct":  0
+}

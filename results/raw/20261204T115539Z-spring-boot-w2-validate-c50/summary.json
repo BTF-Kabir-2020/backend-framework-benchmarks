@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T115539Z-spring-boot-w2-validate-c50",
+    "framework":  "spring-boot",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  47136.4,
+    "meanRps":  47901.5,
+    "minRps":  45439.2,
+    "maxRps":  50974,
+    "cvPercent":  4.46,
+    "stability":  "stable",
+    "medianP50ms":  0.86,
+    "medianP95ms":  2.64,
+    "medianP99ms":  4.47,
+    "maxErrorsPct":  0
+}

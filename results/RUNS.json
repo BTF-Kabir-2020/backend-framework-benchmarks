@@ -1,0 +1,3211 @@
+﻿{
+    "generatedUtc":  "20261205T002143Z",
+    "totals":  {
+                   "runs":  188,
+                   "classified":  173,
+                   "excluded":  12,
+                   "incomplete":  3
+               },
+    "classified":  [
+                       {
+                           "runId":  "20261204T123242Z-astro-w1-minimal-c50",
+                           "framework":  "astro",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2482.2,
+                           "cvPercent":  0.84,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123551Z-astro-w1-minimal-c50",
+                           "framework":  "astro",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2077.4,
+                           "cvPercent":  0.59,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T221508Z-axum-w1-minimal-c50",
+                           "framework":  "axum",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  59694.3,
+                           "cvPercent":  3.49,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T221616Z-axum-w1-minimal-c50",
+                           "framework":  "axum",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  13313.7,
+                           "cvPercent":  1.54,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230018Z-echo-w1-minimal-c50",
+                           "framework":  "echo",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  31763.3,
+                           "cvPercent":  7.07,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230341Z-echo-w1-minimal-c50",
+                           "framework":  "echo",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  9948.5,
+                           "cvPercent":  1.71,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T221934Z-express-w1-minimal-c50",
+                           "framework":  "express",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2964.5,
+                           "cvPercent":  4.5,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222040Z-express-w1-minimal-c50",
+                           "framework":  "express",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2784,
+                           "cvPercent":  3.85,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230702Z-fastify-w1-minimal-c50",
+                           "framework":  "fastify",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7104,
+                           "cvPercent":  1.65,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231018Z-fastify-w1-minimal-c50",
+                           "framework":  "fastify",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6614.3,
+                           "cvPercent":  3.55,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225331Z-fiber-w1-minimal-c50",
+                           "framework":  "fiber",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  62285.3,
+                           "cvPercent":  1.82,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225653Z-fiber-w1-minimal-c50",
+                           "framework":  "fiber",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  14124.5,
+                           "cvPercent":  6.66,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224651Z-gin-w1-minimal-c50",
+                           "framework":  "gin",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  45370.1,
+                           "cvPercent":  5.82,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225010Z-gin-w1-minimal-c50",
+                           "framework":  "gin",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  10439.8,
+                           "cvPercent":  3.2,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120055Z-javalin-w1-minimal-c50",
+                           "framework":  "javalin",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  99080.8,
+                           "cvPercent":  4.95,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120406Z-javalin-w1-minimal-c50",
+                           "framework":  "javalin",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  13613.6,
+                           "cvPercent":  1.63,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100509Z-laravel-php-w1-minimal-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1675.6,
+                           "cvPercent":  2.39,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100816Z-laravel-php-w1-minimal-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  199.7,
+                           "cvPercent":  3.15,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T095842Z-laravel-rust-w1-minimal-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  42036.8,
+                           "cvPercent":  6.51,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100158Z-laravel-rust-w1-minimal-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  8506.7,
+                           "cvPercent":  1.22,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231950Z-nextjs-w1-minimal-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  721.1,
+                           "cvPercent":  9.48,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232258Z-nextjs-w1-minimal-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  660.9,
+                           "cvPercent":  3.39,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T221724Z-node-native-w1-minimal-c50",
+                           "framework":  "node-native",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7624.7,
+                           "cvPercent":  4.25,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T221828Z-node-native-w1-minimal-c50",
+                           "framework":  "node-native",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  8217.7,
+                           "cvPercent":  2.61,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121958Z-python-django-w1-minimal-c50",
+                           "framework":  "python-django",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2545.8,
+                           "cvPercent":  2.51,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122309Z-python-django-w1-minimal-c50",
+                           "framework":  "python-django",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1452.2,
+                           "cvPercent":  2.54,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121338Z-python-fastapi-w1-minimal-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  20295,
+                           "cvPercent":  9.77,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121648Z-python-fastapi-w1-minimal-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6058.5,
+                           "cvPercent":  1.42,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122622Z-python-flask-w1-minimal-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2635.2,
+                           "cvPercent":  6.15,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122932Z-python-flask-w1-minimal-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1659.7,
+                           "cvPercent":  2.89,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231330Z-rocket-w1-minimal-c50",
+                           "framework":  "rocket",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  70105.4,
+                           "cvPercent":  2.67,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231642Z-rocket-w1-minimal-c50",
+                           "framework":  "rocket",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  13034.4,
+                           "cvPercent":  2.7,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115434Z-spring-boot-w1-minimal-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  61917.2,
+                           "cvPercent":  2.46,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115747Z-spring-boot-w1-minimal-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  9354.3,
+                           "cvPercent":  1.06,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120716Z-vertx-w1-minimal-c50",
+                           "framework":  "vertx",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  17540.2,
+                           "cvPercent":  6.05,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121026Z-vertx-w1-minimal-c50",
+                           "framework":  "vertx",
+                           "workload":  "w1-minimal",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  17270.6,
+                           "cvPercent":  6.2,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123344Z-astro-w2-validate-c50",
+                           "framework":  "astro",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1920.5,
+                           "cvPercent":  1.3,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123654Z-astro-w2-validate-c50",
+                           "framework":  "astro",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1956.5,
+                           "cvPercent":  2.1,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T223511Z-axum-w2-validate-c50",
+                           "framework":  "axum",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  56739.4,
+                           "cvPercent":  8.16,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222145Z-axum-w2-validate-c50",
+                           "framework":  "axum",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  13336,
+                           "cvPercent":  3.48,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230126Z-echo-w2-validate-c50",
+                           "framework":  "echo",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  32328.7,
+                           "cvPercent":  4.63,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230450Z-echo-w2-validate-c50",
+                           "framework":  "echo",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  10064,
+                           "cvPercent":  1.9,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T223933Z-express-w2-validate-c50",
+                           "framework":  "express",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2715.8,
+                           "cvPercent":  14.18,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222609Z-express-w2-validate-c50",
+                           "framework":  "express",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2332.4,
+                           "cvPercent":  5.6,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230809Z-fastify-w2-validate-c50",
+                           "framework":  "fastify",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5623.8,
+                           "cvPercent":  2.21,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231123Z-fastify-w2-validate-c50",
+                           "framework":  "fastify",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6736.7,
+                           "cvPercent":  1.54,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225439Z-fiber-w2-validate-c50",
+                           "framework":  "fiber",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  58543.4,
+                           "cvPercent":  4.81,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225802Z-fiber-w2-validate-c50",
+                           "framework":  "fiber",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  11552.2,
+                           "cvPercent":  3.02,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224758Z-gin-w2-validate-c50",
+                           "framework":  "gin",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  37984.9,
+                           "cvPercent":  2.33,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225118Z-gin-w2-validate-c50",
+                           "framework":  "gin",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  9798.9,
+                           "cvPercent":  1.37,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120200Z-javalin-w2-validate-c50",
+                           "framework":  "javalin",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  75731.1,
+                           "cvPercent":  4.05,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120509Z-javalin-w2-validate-c50",
+                           "framework":  "javalin",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  10086.2,
+                           "cvPercent":  3.01,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100611Z-laravel-php-w2-validate-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1665.9,
+                           "cvPercent":  1.3,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100920Z-laravel-php-w2-validate-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  198.7,
+                           "cvPercent":  0.8,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T095947Z-laravel-rust-w2-validate-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  46917.2,
+                           "cvPercent":  4.42,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100301Z-laravel-rust-w2-validate-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  8473.2,
+                           "cvPercent":  1.06,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232052Z-nextjs-w2-validate-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  627.6,
+                           "cvPercent":  3.89,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232403Z-nextjs-w2-validate-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  583.5,
+                           "cvPercent":  1.25,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T223724Z-node-native-w2-validate-c50",
+                           "framework":  "node-native",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5532.6,
+                           "cvPercent":  1.97,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222355Z-node-native-w2-validate-c50",
+                           "framework":  "node-native",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5496.7,
+                           "cvPercent":  4,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122101Z-python-django-w2-validate-c50",
+                           "framework":  "python-django",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2333,
+                           "cvPercent":  1.31,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122414Z-python-django-w2-validate-c50",
+                           "framework":  "python-django",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1173.5,
+                           "cvPercent":  8.05,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121442Z-python-fastapi-w2-validate-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  17713.7,
+                           "cvPercent":  1.52,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121750Z-python-fastapi-w2-validate-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4854.3,
+                           "cvPercent":  7.54,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122725Z-python-flask-w2-validate-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2574.4,
+                           "cvPercent":  2.01,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123035Z-python-flask-w2-validate-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1386.4,
+                           "cvPercent":  10.6,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231435Z-rocket-w2-validate-c50",
+                           "framework":  "rocket",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  23478.7,
+                           "cvPercent":  2.15,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231744Z-rocket-w2-validate-c50",
+                           "framework":  "rocket",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7858.5,
+                           "cvPercent":  1.43,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115539Z-spring-boot-w2-validate-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  47136.4,
+                           "cvPercent":  4.46,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115849Z-spring-boot-w2-validate-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7550.4,
+                           "cvPercent":  1.72,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120820Z-vertx-w2-validate-c50",
+                           "framework":  "vertx",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  11999.4,
+                           "cvPercent":  7.04,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121130Z-vertx-w2-validate-c50",
+                           "framework":  "vertx",
+                           "workload":  "w2-validate",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  12644.6,
+                           "cvPercent":  3.1,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001209Z-astro-w3-items-42-c50",
+                           "framework":  "astro",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1590.6,
+                           "cvPercent":  2.97,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123447Z-astro-w3-items-42-c50",
+                           "framework":  "astro",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1457.5,
+                           "cvPercent":  1.31,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123757Z-astro-w3-items-42-c50",
+                           "framework":  "astro",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1366.1,
+                           "cvPercent":  3.37,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001312Z-astro-w3-items-42-c50",
+                           "framework":  "astro",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1558.4,
+                           "cvPercent":  2.58,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233233Z-axum-w3-items-42-c50",
+                           "framework":  "axum",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  10661,
+                           "cvPercent":  3.85,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T223619Z-axum-w3-items-42-c50",
+                           "framework":  "axum",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7658.6,
+                           "cvPercent":  4.88,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233338Z-axum-w3-items-42-c50",
+                           "framework":  "axum",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  3711,
+                           "cvPercent":  2.62,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222250Z-axum-w3-items-42-c50",
+                           "framework":  "axum",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2975.6,
+                           "cvPercent":  3.57,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235012Z-echo-w3-items-42-c50",
+                           "framework":  "echo",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  20337.9,
+                           "cvPercent":  10.89,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230234Z-echo-w3-items-42-c50",
+                           "framework":  "echo",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  485.4,
+                           "cvPercent":  29.18,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230555Z-echo-w3-items-42-c50",
+                           "framework":  "echo",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  221,
+                           "cvPercent":  60.93,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235115Z-echo-w3-items-42-c50",
+                           "framework":  "echo",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5443.4,
+                           "cvPercent":  4.69,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224038Z-express-w3-items-42-c50",
+                           "framework":  "express",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1501,
+                           "cvPercent":  5.8,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233449Z-express-w3-items-42-c50",
+                           "framework":  "express",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2376.6,
+                           "cvPercent":  4.06,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233552Z-express-w3-items-42-c50",
+                           "framework":  "express",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2410.5,
+                           "cvPercent":  1.46,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222715Z-express-w3-items-42-c50",
+                           "framework":  "express",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1483.1,
+                           "cvPercent":  7.27,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T230913Z-fastify-w3-items-42-c50",
+                           "framework":  "fastify",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  360.2,
+                           "cvPercent":  40.56,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235223Z-fastify-w3-items-42-c50",
+                           "framework":  "fastify",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  3887.9,
+                           "cvPercent":  5.34,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231227Z-fastify-w3-items-42-c50",
+                           "framework":  "fastify",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  938.4,
+                           "cvPercent":  10.92,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235326Z-fastify-w3-items-42-c50",
+                           "framework":  "fastify",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4070.9,
+                           "cvPercent":  1.67,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225546Z-fiber-w3-items-42-c50",
+                           "framework":  "fiber",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2434.1,
+                           "cvPercent":  25.8,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234803Z-fiber-w3-items-42-c50",
+                           "framework":  "fiber",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  25224.3,
+                           "cvPercent":  2.69,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234907Z-fiber-w3-items-42-c50",
+                           "framework":  "fiber",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5863.7,
+                           "cvPercent":  4.48,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225911Z-fiber-w3-items-42-c50",
+                           "framework":  "fiber",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1274.1,
+                           "cvPercent":  36.36,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234555Z-gin-w3-items-42-c50",
+                           "framework":  "gin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  22999.4,
+                           "cvPercent":  3.56,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224904Z-gin-w3-items-42-c50",
+                           "framework":  "gin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2087.2,
+                           "cvPercent":  35.94,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T225224Z-gin-w3-items-42-c50",
+                           "framework":  "gin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1364.2,
+                           "cvPercent":  40.92,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234659Z-gin-w3-items-42-c50",
+                           "framework":  "gin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5452.9,
+                           "cvPercent":  4.87,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000109Z-javalin-w3-items-42-c50",
+                           "framework":  "javalin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  22937.4,
+                           "cvPercent":  3.54,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120303Z-javalin-w3-items-42-c50",
+                           "framework":  "javalin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  21984.5,
+                           "cvPercent":  1.83,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000212Z-javalin-w3-items-42-c50",
+                           "framework":  "javalin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4865.9,
+                           "cvPercent":  1.87,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120612Z-javalin-w3-items-42-c50",
+                           "framework":  "javalin",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4138.1,
+                           "cvPercent":  6.14,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T103156Z-laravel-php-w3-items-42-c1",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  1,
+                           "repetitions":  3,
+                           "medianRps":  53.6,
+                           "cvPercent":  0.53,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224142Z-laravel-php-w3-items-42-c1",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "",
+                           "concurrency":  1,
+                           "repetitions":  5,
+                           "medianRps":  41.6,
+                           "cvPercent":  1.98,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T105945Z-laravel-php-w3-items-42-c1",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  1,
+                           "repetitions":  3,
+                           "medianRps":  53,
+                           "cvPercent":  1.55,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001641Z-laravel-php-w3-items-42-c1",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  1,
+                           "repetitions":  5,
+                           "medianRps":  46.3,
+                           "cvPercent":  7.75,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T103220Z-laravel-php-w3-items-42-c5",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  5,
+                           "repetitions":  3,
+                           "medianRps":  227.3,
+                           "cvPercent":  1.46,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224246Z-laravel-php-w3-items-42-c5",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "",
+                           "concurrency":  5,
+                           "repetitions":  5,
+                           "medianRps":  146.2,
+                           "cvPercent":  4.21,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T110008Z-laravel-php-w3-items-42-c5",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  5,
+                           "repetitions":  3,
+                           "medianRps":  226.9,
+                           "cvPercent":  7.41,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001744Z-laravel-php-w3-items-42-c5",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  5,
+                           "repetitions":  5,
+                           "medianRps":  162,
+                           "cvPercent":  3.97,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T110030Z-laravel-php-w3-items-42-c10",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  10,
+                           "repetitions":  3,
+                           "medianRps":  332.6,
+                           "cvPercent":  1.39,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001847Z-laravel-php-w3-items-42-c10",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  10,
+                           "repetitions":  5,
+                           "medianRps":  226.1,
+                           "cvPercent":  9.63,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T103242Z-laravel-php-w3-items-42-c10",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  10,
+                           "repetitions":  3,
+                           "medianRps":  338.5,
+                           "cvPercent":  3.32,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224350Z-laravel-php-w3-items-42-c10",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "",
+                           "concurrency":  10,
+                           "repetitions":  5,
+                           "medianRps":  188.3,
+                           "cvPercent":  2.25,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T224455Z-laravel-php-w3-items-42-c25",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "",
+                           "concurrency":  25,
+                           "repetitions":  5,
+                           "medianRps":  222.7,
+                           "cvPercent":  5.88,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001952Z-laravel-php-w3-items-42-c25",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  25,
+                           "repetitions":  5,
+                           "medianRps":  258.3,
+                           "cvPercent":  1.47,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T110052Z-laravel-php-w3-items-42-c25",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  25,
+                           "repetitions":  3,
+                           "medianRps":  376.1,
+                           "cvPercent":  5.42,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T103305Z-laravel-php-w3-items-42-c25",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  25,
+                           "repetitions":  3,
+                           "medianRps":  389.5,
+                           "cvPercent":  3.69,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T110115Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  3,
+                           "medianRps":  365.9,
+                           "cvPercent":  1.4,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+                                           "docs/reproduce.md"
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100713Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  356.4,
+                           "cvPercent":  7.02,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234132Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  309,
+                           "cvPercent":  6.94,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101328Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  382,
+                           "cvPercent":  2.9,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T103329Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  3,
+                           "medianRps":  394.7,
+                           "cvPercent":  5.76,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T105344Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  406.7,
+                           "cvPercent":  8.77,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234236Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  76.9,
+                           "cvPercent":  2.51,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T105448Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  85.3,
+                           "cvPercent":  1.62,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101431Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  85.6,
+                           "cvPercent":  0.43,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101023Z-laravel-php-w3-items-42-c50",
+                           "framework":  "laravel-php",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  79.9,
+                           "cvPercent":  3.36,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101644Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  397.1,
+                           "cvPercent":  8.85,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T105550Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1303.3,
+                           "cvPercent":  1.58,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234344Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1074.7,
+                           "cvPercent":  1.7,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234447Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  158.7,
+                           "cvPercent":  1.79,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101747Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  84,
+                           "cvPercent":  1.92,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T105653Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "laravel-php-persistent",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  192.1,
+                           "cvPercent":  2.07,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100052Z-laravel-rust-w3-items-42-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  48254.2,
+                           "cvPercent":  1.92,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233916Z-laravel-rust-w3-items-42-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  43584.4,
+                           "cvPercent":  4.99,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T100405Z-laravel-rust-w3-items-42-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  8374.2,
+                           "cvPercent":  1.58,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T234022Z-laravel-rust-w3-items-42-c50",
+                           "framework":  "laravel-rust",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7524,
+                           "cvPercent":  5.21,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232154Z-nextjs-w3-items-42-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  467.9,
+                           "cvPercent":  2.33,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235644Z-nextjs-w3-items-42-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  648.1,
+                           "cvPercent":  8.02,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232507Z-nextjs-w3-items-42-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  414.6,
+                           "cvPercent":  3.38,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235746Z-nextjs-w3-items-42-c50",
+                           "framework":  "nextjs",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  584.4,
+                           "cvPercent":  2.6,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233702Z-node-native-w3-items-42-c50",
+                           "framework":  "node-native",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4360.4,
+                           "cvPercent":  3.06,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T223828Z-node-native-w3-items-42-c50",
+                           "framework":  "node-native",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2748.9,
+                           "cvPercent":  3.51,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T233805Z-node-native-w3-items-42-c50",
+                           "framework":  "node-native",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4247.1,
+                           "cvPercent":  2.21,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T222502Z-node-native-w3-items-42-c50",
+                           "framework":  "node-native",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  2349.9,
+                           "cvPercent":  8.14,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122205Z-python-django-w3-items-42-c50",
+                           "framework":  "python-django",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1102.1,
+                           "cvPercent":  1.02,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000744Z-python-django-w3-items-42-c50",
+                           "framework":  "python-django",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1262.7,
+                           "cvPercent":  3.86,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122518Z-python-django-w3-items-42-c50",
+                           "framework":  "python-django",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  875.6,
+                           "cvPercent":  4.47,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000848Z-python-django-w3-items-42-c50",
+                           "framework":  "python-django",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  929,
+                           "cvPercent":  7.75,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000532Z-python-fastapi-w3-items-42-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5445.2,
+                           "cvPercent":  9.57,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121545Z-python-fastapi-w3-items-42-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5839.6,
+                           "cvPercent":  1.15,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121854Z-python-fastapi-w3-items-42-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1446.6,
+                           "cvPercent":  4.04,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000635Z-python-fastapi-w3-items-42-c50",
+                           "framework":  "python-fastapi",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1725.5,
+                           "cvPercent":  5.05,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000957Z-python-flask-w3-items-42-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1604,
+                           "cvPercent":  3.25,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T122828Z-python-flask-w3-items-42-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  1518,
+                           "cvPercent":  3.78,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T001100Z-python-flask-w3-items-42-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  901.8,
+                           "cvPercent":  4.97,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T123139Z-python-flask-w3-items-42-c50",
+                           "framework":  "python-flask",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  878.5,
+                           "cvPercent":  2.73,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231539Z-rocket-w3-items-42-c50",
+                           "framework":  "rocket",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5,
+                           "cvPercent":  0,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T232756Z-rocket-w3-items-42-c50",
+                           "framework":  "rocket",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  12874.8,
+                           "cvPercent":  2.33,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235433Z-rocket-w3-items-42-c50",
+                           "framework":  "rocket",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  15236,
+                           "cvPercent":  3.19,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T231847Z-rocket-w3-items-42-c50",
+                           "framework":  "rocket",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  5,
+                           "cvPercent":  0,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235536Z-rocket-w3-items-42-c50",
+                           "framework":  "rocket",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  3410.1,
+                           "cvPercent":  0.72,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T235857Z-spring-boot-w3-items-42-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  20738.8,
+                           "cvPercent":  3.32,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115643Z-spring-boot-w3-items-42-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  20386.1,
+                           "cvPercent":  2.38,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115952Z-spring-boot-w3-items-42-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4068.1,
+                           "cvPercent":  6.15,
+                           "stability":  "unstable",
+                           "class":  "classified",
+                           "reason":  "CV \u003e 5% - unstable, publish with the caveat",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000001Z-spring-boot-w3-items-42-c50",
+                           "framework":  "spring-boot",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  4048.7,
+                           "cvPercent":  1.59,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000320Z-vertx-w3-items-42-c50",
+                           "framework":  "vertx",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  7320.5,
+                           "cvPercent":  3.9,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T120923Z-vertx-w3-items-42-c50",
+                           "framework":  "vertx",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "all-core",
+                           "cpuSet":  "0-15",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6213.1,
+                           "cvPercent":  0.89,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261205T000423Z-vertx-w3-items-42-c50",
+                           "framework":  "vertx",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6447,
+                           "cvPercent":  4.22,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T121234Z-vertx-w3-items-42-c50",
+                           "framework":  "vertx",
+                           "workload":  "w3-items-42",
+                           "cpuMode":  "single-core",
+                           "cpuSet":  "0",
+                           "concurrency":  50,
+                           "repetitions":  5,
+                           "medianRps":  6341.5,
+                           "cvPercent":  0.81,
+                           "stability":  "stable",
+                           "class":  "classified",
+                           "reason":  "",
+                           "citedBy":  [
+
+                                       ]
+                       }
+                   ],
+    "excluded":  [
+                     {
+                         "runId":  "20261203T190858Z-axum-w1-minimal-c50",
+                         "framework":  "axum",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  87275.6,
+                         "cvPercent":  7.14,
+                         "stability":  "unstable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T191001Z-node-native-w1-minimal-c50",
+                         "framework":  "node-native",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  8849.8,
+                         "cvPercent":  0.85,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T191103Z-express-w1-minimal-c50",
+                         "framework":  "express",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  3863.6,
+                         "cvPercent":  1.57,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T191223Z-axum-w1-minimal-c50",
+                         "framework":  "axum",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  16986.2,
+                         "cvPercent":  3.13,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T191325Z-node-native-w1-minimal-c50",
+                         "framework":  "node-native",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  9198.3,
+                         "cvPercent":  1.76,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T191426Z-express-w1-minimal-c50",
+                         "framework":  "express",
+                         "workload":  "w1-minimal",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  5,
+                         "medianRps":  3791.6,
+                         "cvPercent":  4.98,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T194736Z-axum-w2-validate-c50",
+                         "framework":  "axum",
+                         "workload":  "w2-validate",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  99016.1,
+                         "cvPercent":  3.49,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T194817Z-node-native-w2-validate-c50",
+                         "framework":  "node-native",
+                         "workload":  "w2-validate",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  7409.5,
+                         "cvPercent":  1.4,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T194857Z-express-w2-validate-c50",
+                         "framework":  "express",
+                         "workload":  "w2-validate",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  3979.9,
+                         "cvPercent":  1.13,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T194936Z-axum-w3-items-42-c50",
+                         "framework":  "axum",
+                         "workload":  "w3-items-42",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  14076.2,
+                         "cvPercent":  2.52,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T195016Z-node-native-w3-items-42-c50",
+                         "framework":  "node-native",
+                         "workload":  "w3-items-42",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  4401.5,
+                         "cvPercent":  2.1,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     },
+                     {
+                         "runId":  "20261203T195056Z-express-w3-items-42-c50",
+                         "framework":  "express",
+                         "workload":  "w3-items-42",
+                         "cpuMode":  "",
+                         "cpuSet":  "",
+                         "concurrency":  50,
+                         "repetitions":  3,
+                         "medianRps":  2540.1,
+                         "cvPercent":  1.42,
+                         "stability":  "stable",
+                         "class":  "excluded",
+                         "reason":  "no cpuMode in meta.json (recorded before the dual-mode recorder); cannot prove which cores ran",
+                         "citedBy":  [
+
+                                     ]
+                     }
+                 ],
+    "incomplete":  [
+                       {
+                           "runId":  "20261204T095755Z-laravel-rust-w1-minimal-c50",
+                           "framework":  "",
+                           "workload":  "",
+                           "cpuMode":  "",
+                           "cpuSet":  "",
+                           "concurrency":  null,
+                           "repetitions":  null,
+                           "medianRps":  null,
+                           "cvPercent":  null,
+                           "stability":  "",
+                           "class":  "incomplete",
+                           "reason":  "meta.json missing",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T101535Z-laravel-php-persistent-w3-items-42-c50",
+                           "framework":  "",
+                           "workload":  "",
+                           "cpuMode":  "",
+                           "cpuSet":  "",
+                           "concurrency":  null,
+                           "repetitions":  null,
+                           "medianRps":  null,
+                           "cvPercent":  null,
+                           "stability":  "",
+                           "class":  "incomplete",
+                           "reason":  "meta.json missing",
+                           "citedBy":  [
+
+                                       ]
+                       },
+                       {
+                           "runId":  "20261204T115221Z-spring-boot-w1-minimal-c50",
+                           "framework":  "",
+                           "workload":  "",
+                           "cpuMode":  "",
+                           "cpuSet":  "",
+                           "concurrency":  null,
+                           "repetitions":  null,
+                           "medianRps":  null,
+                           "cvPercent":  null,
+                           "stability":  "",
+                           "class":  "incomplete",
+                           "reason":  "meta.json missing",
+                           "citedBy":  [
+
+                                       ]
+                       }
+                   ]
+}

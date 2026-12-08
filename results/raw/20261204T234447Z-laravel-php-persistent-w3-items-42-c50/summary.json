@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T234447Z-laravel-php-persistent-w3-items-42-c50",
+    "framework":  "laravel-php-persistent",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  158.7,
+    "meanRps":  159,
+    "minRps":  155.3,
+    "maxRps":  164,
+    "cvPercent":  1.79,
+    "stability":  "stable",
+    "medianP50ms":  309.9,
+    "medianP95ms":  415.74,
+    "medianP99ms":  606.49,
+    "maxErrorsPct":  0
+}

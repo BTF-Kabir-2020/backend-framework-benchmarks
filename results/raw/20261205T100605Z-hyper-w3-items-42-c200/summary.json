@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T100605Z-hyper-w3-items-42-c200",
+    "framework":  "hyper",
+    "workload":  "w3-items-42",
+    "concurrency":  200,
+    "repetitions":  5,
+    "medianRps":  1174.7,
+    "meanRps":  1253,
+    "minRps":  932.6,
+    "maxRps":  1627.8,
+    "cvPercent":  19.99,
+    "stability":  "unstable",
+    "medianP50ms":  166.12,
+    "medianP95ms":  239.17,
+    "medianP99ms":  364.07,
+    "maxErrorsPct":  0
+}

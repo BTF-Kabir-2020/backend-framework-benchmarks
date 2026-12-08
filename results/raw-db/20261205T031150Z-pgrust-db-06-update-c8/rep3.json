@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-06-update",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 23334,
+  "failedOps": 0,
+  "requestsPerSec": 2333,
+  "latencyMs": {
+    "max": 82.229,
+    "mean": 3.412,
+    "min": 0.112,
+    "p50": 3.188,
+    "p95": 6.255,
+    "p99": 13.904
+  },
+  "latencySamples": 23334,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T03:12:13Z",
+  "endedUtc": "2026-12-05T03:12:23Z"
+}

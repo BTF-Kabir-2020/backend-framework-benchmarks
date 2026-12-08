@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "343.60%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "19.28MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "4.22GB / 4.03GB",
+        "PIDs":  "82",
+        "target":  "bench-fiber-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "419.27%",
+        "Container":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50",
+        "ID":  "9b8dd1d9b594",
+        "MemPerc":  "0.13%",
+        "MemUsage":  "40.68MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50",
+        "NetIO":  "36.4MB / 38.3MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "635.41%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "19.73MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "4.29GB / 4.08GB",
+        "PIDs":  "82",
+        "target":  "bench-fiber-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "443.73%",
+        "Container":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50",
+        "ID":  "9b8dd1d9b594",
+        "MemPerc":  "0.33%",
+        "MemUsage":  "107.1MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50",
+        "NetIO":  "96.3MB / 102MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103654Z-fiber-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "624.52%",
+        "Container":  "bench-fiber-1",
+        "ID":  "ff5e4dc1a6d6",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "20.1MiB / 31.31GiB",
+        "Name":  "bench-fiber-1",
+        "NetIO":  "4.35GB / 4.15GB",
+        "PIDs":  "82",
+        "target":  "bench-fiber-1"
+    }
+]

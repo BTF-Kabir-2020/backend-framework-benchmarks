@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T055229Z-express-w1-minimal-c1",
+    "framework":  "express",
+    "workload":  "w1-minimal",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  4141.5,
+    "meanRps":  4109.7,
+    "minRps":  3976.1,
+    "maxRps":  4181.2,
+    "cvPercent":  1.85,
+    "stability":  "stable",
+    "medianP50ms":  0.21,
+    "medianP95ms":  0.3,
+    "medianP99ms":  0.56,
+    "maxErrorsPct":  0
+}

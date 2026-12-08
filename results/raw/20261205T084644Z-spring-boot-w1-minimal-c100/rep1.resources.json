@@ -1,0 +1,79 @@
+﻿[
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "255.23%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "1.90%",
+        "MemUsage":  "609MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "452MB / 442MB",
+        "PIDs":  "141"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "815.41%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.15%",
+        "MemUsage":  "689.9MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "479MB / 468MB",
+        "PIDs":  "142"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "829.81%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.15%",
+        "MemUsage":  "690.1MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "508MB / 497MB",
+        "PIDs":  "142"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "818.34%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.15%",
+        "MemUsage":  "690MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "538MB / 526MB",
+        "PIDs":  "142"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "823.62%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.15%",
+        "MemUsage":  "689.2MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "567MB / 554MB",
+        "PIDs":  "142"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "406.58%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.14%",
+        "MemUsage":  "687MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "587MB / 574MB",
+        "PIDs":  "142"
+    },
+    {
+        "BlockIO":  "0B / 10.9MB",
+        "CPUPerc":  "0.12%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.14%",
+        "MemUsage":  "687MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "587MB / 574MB",
+        "PIDs":  "142"
+    }
+]

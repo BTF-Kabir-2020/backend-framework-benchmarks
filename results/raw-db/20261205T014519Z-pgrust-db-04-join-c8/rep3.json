@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-04-join",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 44726,
+  "failedOps": 0,
+  "requestsPerSec": 4471.1,
+  "latencyMs": {
+    "max": 16.714,
+    "mean": 1.783,
+    "min": 0.248,
+    "p50": 1.629,
+    "p95": 3.477,
+    "p99": 5.774
+  },
+  "latencySamples": 44726,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T01:45:47Z",
+  "endedUtc": "2026-12-05T01:46:00Z"
+}

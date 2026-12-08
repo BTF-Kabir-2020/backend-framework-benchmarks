@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T103548Z-gin-w1-minimal-c50",
+    "framework":  "gin",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  13819.3,
+    "meanRps":  13699.2,
+    "minRps":  13010.2,
+    "maxRps":  14049.6,
+    "cvPercent":  2.69,
+    "stability":  "stable",
+    "medianP50ms":  3.54,
+    "medianP95ms":  6.7,
+    "medianP99ms":  8.41,
+    "maxErrorsPct":  0
+}

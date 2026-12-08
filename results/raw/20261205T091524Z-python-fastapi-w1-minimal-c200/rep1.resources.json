@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "137.34%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "171.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "557MB / 592MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "403.23%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "170.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "567MB / 602MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "387.60%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "171.1MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "576MB / 612MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "385.44%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "171.3MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "586MB / 622MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "386.03%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "170.3MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "595MB / 632MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "242.72%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.52%",
+        "MemUsage":  "168.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "603MB / 640MB",
+        "PIDs":  "26"
+    }
+]

@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "324.48%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.3MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "833MB / 878MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "402.25%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.4MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "835MB / 879MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "406.75%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.3MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "836MB / 880MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "404.43%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "838MB / 881MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "402.86%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "184.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "839MB / 883MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "42.06%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "183.4MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "840MB / 883MB",
+        "PIDs":  "26"
+    }
+]

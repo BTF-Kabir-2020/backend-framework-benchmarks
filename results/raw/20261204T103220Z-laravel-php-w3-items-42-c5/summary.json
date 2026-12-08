@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T103220Z-laravel-php-w3-items-42-c5",
+    "framework":  "laravel-php",
+    "workload":  "w3-items-42",
+    "concurrency":  5,
+    "repetitions":  3,
+    "medianRps":  227.3,
+    "meanRps":  228.5,
+    "minRps":  225.1,
+    "maxRps":  233,
+    "cvPercent":  1.46,
+    "stability":  "stable",
+    "medianP50ms":  21.48,
+    "medianP95ms":  25.46,
+    "medianP99ms":  28.46,
+    "maxErrorsPct":  0
+}

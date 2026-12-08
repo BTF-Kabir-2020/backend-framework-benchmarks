@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T105127Z-javalin-w1-minimal-c50",
+    "framework":  "javalin",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  13733.1,
+    "meanRps":  13694,
+    "minRps":  13531.4,
+    "maxRps":  13800.5,
+    "cvPercent":  0.75,
+    "stability":  "stable",
+    "medianP50ms":  0.19,
+    "medianP95ms":  6.54,
+    "medianP99ms":  132.23,
+    "maxErrorsPct":  0
+}

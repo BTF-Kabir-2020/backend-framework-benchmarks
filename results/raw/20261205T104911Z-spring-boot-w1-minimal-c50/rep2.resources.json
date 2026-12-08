@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 19.6MB",
+        "CPUPerc":  "51.67%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.40%",
+        "MemUsage":  "768.7MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "2.52GB / 2.47GB",
+        "PIDs":  "92",
+        "target":  "bench-spring-boot-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "54.45%",
+        "Container":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50",
+        "ID":  "0fa5d0df1737",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "13.58MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50",
+        "NetIO":  "3.93MB / 3.99MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 19.6MB",
+        "CPUPerc":  "100.53%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.40%",
+        "MemUsage":  "769.1MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "2.53GB / 2.48GB",
+        "PIDs":  "93",
+        "target":  "bench-spring-boot-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "55.22%",
+        "Container":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50",
+        "ID":  "0fa5d0df1737",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "20.95MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50",
+        "NetIO":  "10.8MB / 11MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104911Z-spring-boot-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 19.6MB",
+        "CPUPerc":  "100.92%",
+        "Container":  "bench-spring-boot-1",
+        "ID":  "6afd28421c6d",
+        "MemPerc":  "2.40%",
+        "MemUsage":  "769MiB / 31.31GiB",
+        "Name":  "bench-spring-boot-1",
+        "NetIO":  "2.54GB / 2.48GB",
+        "PIDs":  "93",
+        "target":  "bench-spring-boot-1"
+    }
+]

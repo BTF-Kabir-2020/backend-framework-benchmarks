@@ -1,0 +1,15 @@
+﻿{
+    "framework":  "laravel-php",
+    "version":  "12.75.0 (pinned exactly in composer.json)",
+    "versionReason":  "Every 11.x release is blocked by Composer\u0027s advisory policy (33 PKSA advisories covering v11.0.0..v11.57.2), so 11.x cannot be installed without disabling that policy. 12.75.0 is the latest stable that resolves cleanly. Laravel Rust mirrors Laravel\u0027s API surface; for the four contract routes (routing, a DB select, JSON encoding, manual validation) 11.x and 12.x share the same code path, so the major-version gap does not confound the measurement. Recorded here rather than hidden.",
+    "runtime":  "php 8.2-fpm-bookworm + nginx 1.22 (Debian)",
+    "databaseDriver":  "pdo_pgsql, Laravel query builder / DB facade",
+    "validationFacility":  "manual json_decode + explicit checks (Laravel Validator not used: its 422 body differs from the contract)",
+    "buildCommand":  "composer install --no-dev --no-scripts --prefer-dist",
+    "runCommand":  "php-fpm -D \u0026\u0026 nginx -g \u0027daemon off;\u0027",
+    "serverBinding":  "nginx listen 8080, php-fpm 127.0.0.1:9000",
+    "phpFpmPool":  "pm=dynamic, max_children=64, start_servers=16, min_spare=8, max_spare=32, max_requests=0",
+    "notes":  "Stock Laravel deployment shape: nginx in front of php-fpm. The dev server (`php artisan serve`) is not used because it is single-threaded and would misrepresent the framework. Routes are registered with `withRouting(using:)` so no /api prefix and no web middleware group applies.",
+    "serialization":  "response()-\u003ejson() of PHP arrays built in canonical key order; PHP preserves array insertion order, so the literal order is the guarantee.",
+    "workerModel":  "nginx in front of php-fpm with pm=dynamic, max_children=64; one PHP worker process per concurrent request."
+}

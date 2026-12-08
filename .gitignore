@@ -1,0 +1,53 @@
+﻿# Build logs produced by the local harness. They are evidence for a single
+# machine, not for the repository: every build is reproducible from its
+# Dockerfile and pinned versions.
+build-*.log
+
+# OpenCode session exports. Scratch state, never part of the benchmark.
+session-*.json
+
+# Local raw runs are kept (results/raw/) because they are the primary data.
+# Anything derived is regenerated from them.
+results/processed/
+
+# Host-side build artifacts, in case a tool is ever run outside Docker.
+target/
+node_modules/
+.next/
+vendor/
+
+# Editor and OS noise.
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local scratch: build logs and session exports moved out of the repo root.
+.local-scratch/
+
+# Secrets / local credentials (never commit).
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*.secrets
+secrets/
+.credentials/
+*.local
+
+# Local private drafts/notes (generic, kept on disk)
+_drafts/
+.notes/
+*.private.*
+
+# Local temp/editor leftovers (generic)
+*.bak
+*.tmp
+*.orig

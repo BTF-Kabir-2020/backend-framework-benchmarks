@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "54.43%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.61%",
+        "MemUsage":  "195.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "1.21GB / 1.27GB",
+        "PIDs":  "26",
+        "target":  "bench-python-fastapi-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "35.14%",
+        "Container":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50",
+        "ID":  "693e70932a7c",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.67MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50",
+        "NetIO":  "3.12MB / 2.95MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "99.56%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.61%",
+        "MemUsage":  "195.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "1.22GB / 1.27GB",
+        "PIDs":  "26",
+        "target":  "bench-python-fastapi-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "36.54%",
+        "Container":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50",
+        "ID":  "693e70932a7c",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "16.36MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50",
+        "NetIO":  "8.56MB / 8.06MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105550Z-python-fastapi-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "99.99%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.61%",
+        "MemUsage":  "195.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "1.22GB / 1.28GB",
+        "PIDs":  "26",
+        "target":  "bench-python-fastapi-1"
+    }
+]

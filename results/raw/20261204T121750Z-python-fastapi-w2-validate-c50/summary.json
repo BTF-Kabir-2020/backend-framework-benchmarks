@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T121750Z-python-fastapi-w2-validate-c50",
+    "framework":  "python-fastapi",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  4854.3,
+    "meanRps":  4656.1,
+    "minRps":  4115,
+    "maxRps":  4978.5,
+    "cvPercent":  7.54,
+    "stability":  "unstable",
+    "medianP50ms":  14.12,
+    "medianP95ms":  17.32,
+    "medianP99ms":  29.16,
+    "maxErrorsPct":  0
+}

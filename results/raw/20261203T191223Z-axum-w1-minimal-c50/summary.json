@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261203T191223Z-axum-w1-minimal-c50",
+    "framework":  "axum",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  16986.2,
+    "meanRps":  16888.6,
+    "minRps":  16195.8,
+    "maxRps":  17749.4,
+    "cvPercent":  3.13,
+    "stability":  "stable",
+    "medianP50ms":  2.11,
+    "medianP95ms":  3.46,
+    "medianP99ms":  56.03,
+    "maxErrorsPct":  0
+}

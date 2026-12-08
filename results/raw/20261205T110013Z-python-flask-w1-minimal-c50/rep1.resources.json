@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "52.79%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "444MB / 490MB",
+        "PIDs":  "53",
+        "target":  "bench-python-flask-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "15.49%",
+        "Container":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50",
+        "ID":  "b74909cf16c8",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.352MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50",
+        "NetIO":  "1.49MB / 1.24MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "98.99%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141.1MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "446MB / 492MB",
+        "PIDs":  "53",
+        "target":  "bench-python-flask-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "15.25%",
+        "Container":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50",
+        "ID":  "b74909cf16c8",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "11.45MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50",
+        "NetIO":  "4.07MB / 3.36MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110013Z-python-flask-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "98.71%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "140.7MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "449MB / 495MB",
+        "PIDs":  "53",
+        "target":  "bench-python-flask-1"
+    }
+]

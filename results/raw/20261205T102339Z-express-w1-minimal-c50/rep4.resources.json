@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "44.64%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "89.28MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "29.4MB / 41MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "24.17%",
+        "Container":  "bench-load-20261205T102339Z-express-w1-minimal-c50",
+        "ID":  "8cf63fd3c1c2",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "11.16MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102339Z-express-w1-minimal-c50",
+        "NetIO":  "2.54MB / 1.75MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102339Z-express-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "106.33%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "88.59MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "32.6MB / 45.8MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "23.61%",
+        "Container":  "bench-load-20261205T102339Z-express-w1-minimal-c50",
+        "ID":  "8cf63fd3c1c2",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "14.58MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102339Z-express-w1-minimal-c50",
+        "NetIO":  "7.34MB / 5.03MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102339Z-express-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "105.80%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "88.35MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "35.9MB / 50.6MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    }
+]

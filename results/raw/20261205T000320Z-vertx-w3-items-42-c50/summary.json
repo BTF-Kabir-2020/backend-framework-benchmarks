@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T000320Z-vertx-w3-items-42-c50",
+    "framework":  "vertx",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  7320.5,
+    "meanRps":  7308,
+    "minRps":  6907.7,
+    "maxRps":  7739.5,
+    "cvPercent":  3.9,
+    "stability":  "stable",
+    "medianP50ms":  6.49,
+    "medianP95ms":  8.41,
+    "medianP99ms":  12.43,
+    "maxErrorsPct":  0
+}

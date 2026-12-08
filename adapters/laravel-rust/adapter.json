@@ -1,0 +1,22 @@
+﻿{
+    "framework":  "laravel-rust",
+    "version":  "0.1.0+framework.dbacbfa",
+    "runtime":  "rust 1.99.1 (rust:1-bookworm), edition 2024",
+    "frameworkSource":  "https://github.com/laravel/rust-framework @ dbacbfadd7e2ce1c9fc98879d6e1fdae55c30739",
+    "frameworkCrate":  "laravel-rust (lib name `laravel`), path dependency, not published to crates.io",
+    "features":  [
+                     "database-postgres"
+                 ],
+    "defaultFeaturesDisabled":  [
+                                    "inertia",
+                                    "minijinja"
+                                ],
+    "databaseDriver":  "framework db layer (sqlx 0.9, tls-rustls-ring)",
+    "validationFacility":  "manual JSON decode + explicit checks (framework `Valid\u003cT\u003e` not used: its 422 body differs from the contract)",
+    "buildCommand":  "cargo build --release",
+    "runCommand":  "/usr/local/bin/adapter",
+    "serverBinding":  "SERVER_HOST / SERVER_PORT",
+    "notes":  "Framework is pre-1.0 with no tagged release; the commit is pinned for reproducibility. Route file registered with `routes` (no /api prefix, no middleware group). Response bodies are structs so key order is declaration order, independent of serde_json feature unification.",
+    "serialization":  "response structs with #[derive(Serialize)]: field declaration order is the canonical key order, independent of serde_json feature unification.",
+    "workerModel":  "single tokio process serving axum routes; database access through the framework sqlx layer, with no pool size configured by the adapter."
+}

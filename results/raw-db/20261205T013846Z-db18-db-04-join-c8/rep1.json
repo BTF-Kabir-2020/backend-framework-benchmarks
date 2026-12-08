@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-04-join",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 127171,
+  "failedOps": 0,
+  "requestsPerSec": 12712.1,
+  "latencyMs": {
+    "max": 9.023,
+    "mean": 0.626,
+    "min": 0.292,
+    "p50": 0.602,
+    "p95": 0.898,
+    "p99": 1.199
+  },
+  "latencySamples": 127171,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T01:38:47Z",
+  "endedUtc": "2026-12-05T01:39:00Z"
+}

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T100920Z-laravel-php-w2-validate-c50",
+    "framework":  "laravel-php",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  198.7,
+    "meanRps":  198.1,
+    "minRps":  195.3,
+    "maxRps":  200,
+    "cvPercent":  0.8,
+    "stability":  "stable",
+    "medianP50ms":  277.7,
+    "medianP95ms":  387.96,
+    "medianP99ms":  460.47,
+    "maxErrorsPct":  0
+}

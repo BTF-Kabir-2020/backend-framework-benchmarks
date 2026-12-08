@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T020426Z-db18-db-09-mixed-oltp-c8",
+    "engine":  "db18",
+    "workload":  "db-09-mixed-oltp",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  8525.7,
+    "meanRps":  7968,
+    "minRps":  5658.2,
+    "maxRps":  9720.1,
+    "cvPercent":  26.2,
+    "stability":  "unstable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.312,
+    "medianP95ms":  3.04,
+    "medianP99ms":  4.88
+}

@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "463.69%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.50%",
+        "MemUsage":  "160.7MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "274MB / 397MB",
+        "PIDs":  "77",
+        "target":  "bench-laravel-php-persistent-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "20.92%",
+        "Container":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50",
+        "ID":  "dd0e5898b737",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.21MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50",
+        "NetIO":  "1.09MB / 700kB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "1219.19%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "162.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "275MB / 399MB",
+        "PIDs":  "78",
+        "target":  "bench-laravel-php-persistent-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "23.70%",
+        "Container":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50",
+        "ID":  "dd0e5898b737",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.34MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50",
+        "NetIO":  "3.2MB / 2.03MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103227Z-laravel-php-persistent-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "1185.72%",
+        "Container":  "bench-laravel-php-persistent-1",
+        "ID":  "ea957386be38",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "163.8MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-persistent-1",
+        "NetIO":  "277MB / 401MB",
+        "PIDs":  "79",
+        "target":  "bench-laravel-php-persistent-1"
+    }
+]

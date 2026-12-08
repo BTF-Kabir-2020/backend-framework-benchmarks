@@ -1,0 +1,12 @@
+{
+  "framework": "hyper",
+  "version": "hyper 1.x (resolved by Cargo in the build), hyper-util 0.1, http-body-util 0.1",
+  "runtime": "rust 1.98.1 (rust:1.98.1-bookworm), tokio multi-thread runtime",
+  "databaseDriver": "tokio-postgres 0.7 via deadpool-postgres 0.14, pool size left at the deadpool default",
+  "validationFacility": "manual serde_json parse of the collected body plus explicit checks (hyper has no validator)",
+  "serialization": "serde_json::to_vec of serde_json::Value: the default Map is a BTreeMap, so object keys are emitted in ascending byte order.",
+  "buildCommand": "cargo build --release",
+  "runCommand": "/usr/local/bin/adapter",
+  "workerModel": "one tokio multi-threaded runtime, one task per connection, non-blocking PostgreSQL client",
+  "notes": "Control adapter, not a framework: hyper's server and service interface with hand-written routing. Port 18102. Release profile: opt-level 3, thin LTO, codegen-units 1, panic abort."
+}

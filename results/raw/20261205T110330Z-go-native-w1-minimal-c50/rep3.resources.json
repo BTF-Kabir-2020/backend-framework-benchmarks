@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "221.97%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "17.67MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "3.09GB / 3.17GB",
+        "PIDs":  "41",
+        "target":  "bench-go-native-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "361.40%",
+        "Container":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50",
+        "ID":  "0d6035ae540f",
+        "MemPerc":  "0.12%",
+        "MemUsage":  "39.02MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50",
+        "NetIO":  "38.4MB / 38MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "760.94%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "17.88MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "3.16GB / 3.24GB",
+        "PIDs":  "41",
+        "target":  "bench-go-native-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "356.43%",
+        "Container":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50",
+        "ID":  "0d6035ae540f",
+        "MemPerc":  "0.35%",
+        "MemUsage":  "111.3MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50",
+        "NetIO":  "109MB / 108MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110330Z-go-native-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "739.12%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "17.8MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "3.22GB / 3.31GB",
+        "PIDs":  "41",
+        "target":  "bench-go-native-1"
+    }
+]

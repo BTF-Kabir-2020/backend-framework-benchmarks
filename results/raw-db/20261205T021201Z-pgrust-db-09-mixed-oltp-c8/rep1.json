@@ -1,0 +1,24 @@
+﻿{
+  "workload": "db-09-mixed-oltp",
+  "kind": "mixed",
+  "readWriteRatio": "80/20",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 60193,
+  "failedOps": 0,
+  "requestsPerSec": 6017.7,
+  "latencyMs": {
+    "max": 108.015,
+    "mean": 1.327,
+    "min": 0.09,
+    "p50": 0.24,
+    "p95": 5.014,
+    "p99": 10.891
+  },
+  "latencySamples": 60193,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T02:12:03Z",
+  "endedUtc": "2026-12-05T02:12:16Z"
+}

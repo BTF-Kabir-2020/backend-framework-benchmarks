@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-10-analytical",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 24,
+  "failedOps": 0,
+  "requestsPerSec": 2,
+  "latencyMs": {
+    "max": 4061.972,
+    "mean": 3940.214,
+    "min": 3835.788,
+    "p50": 3919.511,
+    "p95": 4058.596,
+    "p99": 4061.972
+  },
+  "latencySamples": 24,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T02:07:00Z",
+  "endedUtc": "2026-12-05T02:07:16Z"
+}

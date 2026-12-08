@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "54.68%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.43GB / 4.51GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.27%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "c307a44f41cd",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.79MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "6.39MB / 6.23MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "99.62%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.44GB / 4.53GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "72.15%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "c307a44f41cd",
+        "MemPerc":  "0.08%",
+        "MemUsage":  "24.61MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "17.6MB / 17.2MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "99.53%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.274GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.45GB / 4.54GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    }
+]

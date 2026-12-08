@@ -1,0 +1,18 @@
+[package]
+name = "inertia-laravel-rust"
+version = "0.1.0"
+edition = "2021"
+
+# Manifest-only stub. laravel/rust-framework declares this as an *optional*
+# path dependency at ../inertia-laravel-rust. The adapter builds with
+# `default-features = false`, so the `inertia` feature is off and this crate
+# is never compiled. The directory exists only so cargo's resolver can parse
+# the framework manifest. See adapter.json.
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+axum = []
+ssr = []

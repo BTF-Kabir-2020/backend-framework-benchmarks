@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T104803Z-spring-boot-w1-minimal-c50",
+    "framework":  "spring-boot",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  54404.1,
+    "meanRps":  53508.5,
+    "minRps":  45817.3,
+    "maxRps":  57609.3,
+    "cvPercent":  7.59,
+    "stability":  "unstable",
+    "medianP50ms":  0.69,
+    "medianP95ms":  2.49,
+    "medianP99ms":  4.34,
+    "maxErrorsPct":  0
+}

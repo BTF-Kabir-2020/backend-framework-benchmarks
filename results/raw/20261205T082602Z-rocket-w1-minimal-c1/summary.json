@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T082602Z-rocket-w1-minimal-c1",
+    "framework":  "rocket",
+    "workload":  "w1-minimal",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  5897.5,
+    "meanRps":  5903.2,
+    "minRps":  5835.4,
+    "maxRps":  5969.1,
+    "cvPercent":  0.88,
+    "stability":  "stable",
+    "medianP50ms":  0.16,
+    "medianP95ms":  0.23,
+    "medianP99ms":  0.34,
+    "maxErrorsPct":  0
+}

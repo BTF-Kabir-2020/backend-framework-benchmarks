@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-05-insert",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 16260,
+  "failedOps": 0,
+  "requestsPerSec": 1625.6,
+  "latencyMs": {
+    "max": 79.288,
+    "mean": 4.911,
+    "min": 2.208,
+    "p50": 3.882,
+    "p95": 8.719,
+    "p99": 39.988
+  },
+  "latencySamples": 16260,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T03:10:17Z",
+  "endedUtc": "2026-12-05T03:10:27Z"
+}

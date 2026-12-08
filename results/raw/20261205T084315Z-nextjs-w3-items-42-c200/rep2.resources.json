@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "90.09%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.83%",
+        "MemUsage":  "265MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "103MB / 157MB",
+        "PIDs":  "11"
+    },
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "123.38%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.83%",
+        "MemUsage":  "265.2MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "103MB / 158MB",
+        "PIDs":  "11"
+    },
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "122.93%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.83%",
+        "MemUsage":  "265.6MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "104MB / 159MB",
+        "PIDs":  "11"
+    },
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "122.40%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.83%",
+        "MemUsage":  "266MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "104MB / 160MB",
+        "PIDs":  "11"
+    },
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "122.39%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.83%",
+        "MemUsage":  "265.6MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "105MB / 161MB",
+        "PIDs":  "11"
+    },
+    {
+        "BlockIO":  "348kB / 0B",
+        "CPUPerc":  "67.56%",
+        "Container":  "bench-nextjs-1",
+        "ID":  "4383948c1975",
+        "MemPerc":  "0.84%",
+        "MemUsage":  "269.4MiB / 31.31GiB",
+        "Name":  "bench-nextjs-1",
+        "NetIO":  "106MB / 161MB",
+        "PIDs":  "11"
+    }
+]

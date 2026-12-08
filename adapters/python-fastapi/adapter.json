@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "python-fastapi",
+    "version":  "0.115.6",
+    "runtime":  "python 3.12 (python:3.12-slim-bookworm), uvicorn 0.34.0, uvloop, httptools",
+    "databaseDriver":  "asyncpg 0.30.0 connection pool (min_size=1, max_size=PG_POOL_MAX default 16)",
+    "validationFacility":  "manual json.loads + explicit type checks (FastAPI\u0027s pydantic model would return 400 with its own body on a parse error; the contract requires 422 with a fixed body)",
+    "serialization":  "json.dumps(sort_keys=True, separators=(\u0027,\u0027, \u0027:\u0027)) -\u003e UTF-8 bytes, media_type application/json; charset=utf-8. Keys are sorted by the serializer, not by dict insertion order.",
+    "buildCommand":  "docker build (pip install --no-cache-dir -r requirements.txt)",
+    "runCommand":  "uvicorn main:app --host 0.0.0.0 --port 8080 --workers 4 --loop uvloop --http httptools --no-access-log",
+    "workerModel":  "4 uvicorn worker processes, one event loop each; concurrency inside a worker is async, not threaded",
+    "notes":  "asyncpg pool is created in the ASGI lifespan hook because create_pool needs a running event loop. The w3 query is parameterized and executed against the pool on every request - no result cache, no query cache. bool is rejected as an id because Python treats bool as a subclass of int."
+}

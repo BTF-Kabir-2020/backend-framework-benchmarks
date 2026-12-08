@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-05-insert",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 16560,
+  "failedOps": 0,
+  "requestsPerSec": 1649.5,
+  "latencyMs": {
+    "max": 80.956,
+    "mean": 4.79,
+    "min": 1.685,
+    "p50": 3.728,
+    "p95": 8.828,
+    "p99": 38.713
+  },
+  "latencySamples": 16560,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T03:09:06Z",
+  "endedUtc": "2026-12-05T03:09:16Z"
+}

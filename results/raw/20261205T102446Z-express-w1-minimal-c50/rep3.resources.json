@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "46.33%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "89.98MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "64.7MB / 92.6MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "23.30%",
+        "Container":  "bench-load-20261205T102446Z-express-w1-minimal-c50",
+        "ID":  "ebe9a6ea6d4b",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "11.54MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102446Z-express-w1-minimal-c50",
+        "NetIO":  "2.4MB / 1.65MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102446Z-express-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.38%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "89.28MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "67.8MB / 97.1MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "23.04%",
+        "Container":  "bench-load-20261205T102446Z-express-w1-minimal-c50",
+        "ID":  "ebe9a6ea6d4b",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "13.18MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102446Z-express-w1-minimal-c50",
+        "NetIO":  "7.17MB / 4.91MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102446Z-express-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.69%",
+        "Container":  "bench-express-1",
+        "ID":  "32496dec80b8",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "89.28MiB / 31.31GiB",
+        "Name":  "bench-express-1",
+        "NetIO":  "71MB / 102MB",
+        "PIDs":  "11",
+        "target":  "bench-express-1"
+    }
+]

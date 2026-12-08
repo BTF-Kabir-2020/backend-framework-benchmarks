@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T001209Z-astro-w3-items-42-c50",
+    "framework":  "astro",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  1590.6,
+    "meanRps":  1601.4,
+    "minRps":  1552.4,
+    "maxRps":  1682.7,
+    "cvPercent":  2.97,
+    "stability":  "stable",
+    "medianP50ms":  29.02,
+    "medianP95ms":  40.75,
+    "medianP99ms":  56.41,
+    "maxErrorsPct":  0
+}

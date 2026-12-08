@@ -1,0 +1,5 @@
+{
+  "tool": "oha",
+  "version": "v1.17.0",
+  "purpose": "load generator; runs on the same bridge network as the adapters so no docker-proxy sits in the measured path"
+}

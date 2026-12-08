@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T225439Z-fiber-w2-validate-c50",
+    "framework":  "fiber",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  58543.4,
+    "meanRps":  57574.2,
+    "minRps":  52099.1,
+    "maxRps":  59596.3,
+    "cvPercent":  4.81,
+    "stability":  "stable",
+    "medianP50ms":  0.45,
+    "medianP95ms":  2.74,
+    "medianP99ms":  5.62,
+    "maxErrorsPct":  0
+}

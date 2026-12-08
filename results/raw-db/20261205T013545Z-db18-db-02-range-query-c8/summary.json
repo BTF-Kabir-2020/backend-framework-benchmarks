@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T013545Z-db18-db-02-range-query-c8",
+    "engine":  "db18",
+    "workload":  "db-02-range-query",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  22667.4,
+    "meanRps":  22737.2,
+    "minRps":  22455.9,
+    "maxRps":  23088.3,
+    "cvPercent":  1.42,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.333,
+    "medianP95ms":  0.526,
+    "medianP99ms":  0.718
+}

@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-01-point-lookup",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 210828,
+  "failedOps": 0,
+  "requestsPerSec": 21081.9,
+  "latencyMs": {
+    "max": 12.06,
+    "mean": 0.377,
+    "min": 0.135,
+    "p50": 0.35,
+    "p95": 0.587,
+    "p99": 0.876
+  },
+  "latencySamples": 210828,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T03:37:10Z",
+  "endedUtc": "2026-12-05T03:37:20Z"
+}

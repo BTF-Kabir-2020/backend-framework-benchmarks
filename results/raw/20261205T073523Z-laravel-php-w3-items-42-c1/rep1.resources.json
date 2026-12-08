@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "32.33%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.50%",
+        "MemUsage":  "160.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "59.5MB / 99.1MB",
+        "PIDs":  "71"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "67.31%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.49%",
+        "MemUsage":  "156.7MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "59.7MB / 99.3MB",
+        "PIDs":  "69"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "66.94%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.48%",
+        "MemUsage":  "153.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "59.9MB / 99.6MB",
+        "PIDs":  "67"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "67.41%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.46%",
+        "MemUsage":  "149MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "60.2MB / 99.8MB",
+        "PIDs":  "65"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "67.28%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.45%",
+        "MemUsage":  "145.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "60.4MB / 100MB",
+        "PIDs":  "63"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "36.16%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.43%",
+        "MemUsage":  "139.3MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "60.5MB / 100MB",
+        "PIDs":  "61"
+    }
+]

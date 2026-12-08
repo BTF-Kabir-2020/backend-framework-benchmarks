@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "50.37%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "16.29MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "5.9MB / 7.19MB",
+        "PIDs":  "7"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.57%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "16.29MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "8.3MB / 10.1MB",
+        "PIDs":  "7"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.54%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.82MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "10.7MB / 13.1MB",
+        "PIDs":  "7"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "73.76%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.77MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "13.2MB / 16.1MB",
+        "PIDs":  "7"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "73.64%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.77MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "15.5MB / 18.9MB",
+        "PIDs":  "7"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "35.80%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "14.11MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "17.3MB / 21.2MB",
+        "PIDs":  "7"
+    }
+]

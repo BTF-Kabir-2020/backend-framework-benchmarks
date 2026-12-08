@@ -1,0 +1,79 @@
+﻿[
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "129.64%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "179.5MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "805MB / 852MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "407.42%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "180.7MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "806MB / 854MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "407.04%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "180.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "807MB / 855MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "405.24%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "181.4MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "809MB / 856MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "406.08%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "181.1MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "810MB / 858MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "249.88%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "178.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "812MB / 859MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "647kB / 0B",
+        "CPUPerc":  "0.72%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.56%",
+        "MemUsage":  "179.1MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "812MB / 859MB",
+        "PIDs":  "26"
+    }
+]

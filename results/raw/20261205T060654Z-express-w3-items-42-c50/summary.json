@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T060654Z-express-w3-items-42-c50",
+    "framework":  "express",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2495,
+    "meanRps":  2499.3,
+    "minRps":  2471.9,
+    "maxRps":  2527.6,
+    "cvPercent":  0.86,
+    "stability":  "stable",
+    "medianP50ms":  19.06,
+    "medianP95ms":  23.3,
+    "medianP99ms":  32.05,
+    "maxErrorsPct":  0
+}

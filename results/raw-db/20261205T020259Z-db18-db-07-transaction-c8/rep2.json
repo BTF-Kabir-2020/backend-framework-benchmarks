@@ -1,0 +1,35 @@
+﻿{
+  "workload": "db-07-transaction",
+  "kind": "tx",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 0,
+  "failedOps": 48088,
+  "requestsPerSec": 0,
+  "latencyMs": {
+    "max": 0,
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0
+  },
+  "latencySamples": 0,
+  "errors": [
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)",
+    "ERROR: duplicate key value violates unique constraint \"bench_order_items_pkey\" (SQLSTATE 23505)"
+  ],
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T02:03:14Z",
+  "endedUtc": "2026-12-05T02:03:27Z"
+}

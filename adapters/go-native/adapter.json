@@ -1,0 +1,12 @@
+{
+  "framework": "go-native",
+  "version": "Go 1.26 standard library (net/http, ServeMux with method patterns)",
+  "runtime": "go 1.26 (static binary, distroless base)",
+  "databaseDriver": "database/sql over pgx v5.13.0 stdlib, max 64 connections",
+  "validationFacility": "manual json.Decoder + explicit checks (net/http has no validator)",
+  "serialization": "encoding/json over response structs: struct field declaration order is the canonical key order",
+  "buildCommand": "go build -trimpath -ldflags=\"-s -w\"",
+  "runCommand": "/adapter",
+  "workerModel": "one Go process, net/http server, one goroutine per request; GOMAXPROCS = all logical CPUs",
+  "notes": "Control adapter, not a framework: it is the floor of the Go group. Port 18099."
+}

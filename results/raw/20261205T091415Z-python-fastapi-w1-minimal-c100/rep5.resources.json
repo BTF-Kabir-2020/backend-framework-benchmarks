@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "389.18%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "170.9MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "496MB / 526MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "391.28%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "169.7MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "506MB / 537MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "392.97%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "169.6MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "515MB / 546MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "419.68%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "170.3MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "521MB / 553MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "396.86%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.53%",
+        "MemUsage":  "170.8MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "528MB / 561MB",
+        "PIDs":  "26"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.87%",
+        "Container":  "bench-python-fastapi-1",
+        "ID":  "b9a482ce9f75",
+        "MemPerc":  "0.52%",
+        "MemUsage":  "168.2MiB / 31.31GiB",
+        "Name":  "bench-python-fastapi-1",
+        "NetIO":  "533MB / 566MB",
+        "PIDs":  "26"
+    }
+]

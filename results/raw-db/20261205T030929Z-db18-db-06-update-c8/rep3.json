@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-06-update",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 17221,
+  "failedOps": 0,
+  "requestsPerSec": 1721.9,
+  "latencyMs": {
+    "max": 86.693,
+    "mean": 4.611,
+    "min": 0.153,
+    "p50": 3.834,
+    "p95": 8.622,
+    "p99": 41.691
+  },
+  "latencySamples": 17221,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T03:09:53Z",
+  "endedUtc": "2026-12-05T03:10:03Z"
+}

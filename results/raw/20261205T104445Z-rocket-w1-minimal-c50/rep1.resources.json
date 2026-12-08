@@ -1,0 +1,74 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-rocket-1",
+        "ID":  "4940b3d18bbe",
+        "MemPerc":  "0.13%",
+        "MemUsage":  "40.3MiB / 31.31GiB",
+        "Name":  "bench-rocket-1",
+        "NetIO":  "3.43GB / 5.3GB",
+        "PIDs":  "17",
+        "target":  "bench-rocket-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "81.07%",
+        "Container":  "bench-rocket-1",
+        "ID":  "4940b3d18bbe",
+        "MemPerc":  "0.13%",
+        "MemUsage":  "42.59MiB / 31.31GiB",
+        "Name":  "bench-rocket-1",
+        "NetIO":  "3.43GB / 5.3GB",
+        "PIDs":  "17",
+        "target":  "bench-rocket-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "75.25%",
+        "Container":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50",
+        "ID":  "6bf1bcc3d35a",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "16.8MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50",
+        "NetIO":  "11.5MB / 7.4MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "100.16%",
+        "Container":  "bench-rocket-1",
+        "ID":  "4940b3d18bbe",
+        "MemPerc":  "0.13%",
+        "MemUsage":  "41.9MiB / 31.31GiB",
+        "Name":  "bench-rocket-1",
+        "NetIO":  "3.44GB / 5.32GB",
+        "PIDs":  "17",
+        "target":  "bench-rocket-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "74.14%",
+        "Container":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50",
+        "ID":  "6bf1bcc3d35a",
+        "MemPerc":  "0.08%",
+        "MemUsage":  "24.71MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50",
+        "NetIO":  "28.3MB / 18.2MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104445Z-rocket-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "100.61%",
+        "Container":  "bench-rocket-1",
+        "ID":  "4940b3d18bbe",
+        "MemPerc":  "0.13%",
+        "MemUsage":  "41.9MiB / 31.31GiB",
+        "Name":  "bench-rocket-1",
+        "NetIO":  "3.45GB / 5.33GB",
+        "PIDs":  "17",
+        "target":  "bench-rocket-1"
+    }
+]

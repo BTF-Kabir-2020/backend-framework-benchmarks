@@ -1,0 +1,12 @@
+{
+  "framework": "rocket",
+  "version": "0.5.4",
+  "runtime": "Rust 1.99 (rust:1-bookworm build, debian:bookworm-slim runtime), Rocket 0.5.4 on the tokio multi-threaded runtime",
+  "databaseDriver": "sqlx 0.9.1 PgPool (runtime-tokio, postgres), max_connections = 64",
+  "validationFacility": "manual serde_json parse of the raw &str body plus explicit checks. Rocket's Json<T> guard answers malformed JSON with 400 and an HTML page, and the contract requires 422 with a fixed JSON body.",
+  "serialization": "Rocket's Json responder over structs declared in canonical key order; serde_json emits struct fields in declaration order.",
+  "buildCommand": "cargo build --release",
+  "runCommand": "/usr/local/bin/adapter (CMD), PORT env default 8080",
+  "workerModel": "Rocket async server on tokio, one task per request; the sqlx pool caps database concurrency at 64.",
+  "notes": "Figment config merges address 0.0.0.0 and the PORT env var. The runtime image is Debian slim with ca-certificates only. Release profile: opt-level 3, thin LTO, codegen-units 1."
+}

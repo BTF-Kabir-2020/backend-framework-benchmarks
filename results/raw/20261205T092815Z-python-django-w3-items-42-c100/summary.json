@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T092815Z-python-django-w3-items-42-c100",
+    "framework":  "python-django",
+    "workload":  "w3-items-42",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  758.4,
+    "meanRps":  756.9,
+    "minRps":  728.6,
+    "maxRps":  784.2,
+    "cvPercent":  2.47,
+    "stability":  "stable",
+    "medianP50ms":  131.82,
+    "medianP95ms":  186.8,
+    "medianP99ms":  228.62,
+    "maxErrorsPct":  0
+}

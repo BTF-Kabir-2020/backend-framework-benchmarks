@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "48.60%",
+        "Container":  "bench-fastify-1",
+        "ID":  "d10b5d33d0e4",
+        "MemPerc":  "0.17%",
+        "MemUsage":  "55.59MiB / 31.31GiB",
+        "Name":  "bench-fastify-1",
+        "NetIO":  "630MB / 778MB",
+        "PIDs":  "11",
+        "target":  "bench-fastify-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "47.45%",
+        "Container":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50",
+        "ID":  "75bba1447cf2",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "13.3MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50",
+        "NetIO":  "5.07MB / 4.04MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.79%",
+        "Container":  "bench-fastify-1",
+        "ID":  "d10b5d33d0e4",
+        "MemPerc":  "0.17%",
+        "MemUsage":  "53.79MiB / 31.31GiB",
+        "Name":  "bench-fastify-1",
+        "NetIO":  "637MB / 787MB",
+        "PIDs":  "11",
+        "target":  "bench-fastify-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "47.18%",
+        "Container":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50",
+        "ID":  "75bba1447cf2",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "21.42MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50",
+        "NetIO":  "13.9MB / 11.1MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T104230Z-fastify-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.50%",
+        "Container":  "bench-fastify-1",
+        "ID":  "d10b5d33d0e4",
+        "MemPerc":  "0.17%",
+        "MemUsage":  "53.33MiB / 31.31GiB",
+        "Name":  "bench-fastify-1",
+        "NetIO":  "644MB / 796MB",
+        "PIDs":  "11",
+        "target":  "bench-fastify-1"
+    }
+]

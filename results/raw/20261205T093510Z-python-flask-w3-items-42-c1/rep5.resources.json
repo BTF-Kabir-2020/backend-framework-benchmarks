@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "93.99%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141.1MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "191MB / 228MB",
+        "PIDs":  "53"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "91.74%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141.2MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "192MB / 229MB",
+        "PIDs":  "53"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "91.45%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141.3MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "193MB / 230MB",
+        "PIDs":  "53"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "92.33%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "141MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "194MB / 231MB",
+        "PIDs":  "53"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "91.40%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.44%",
+        "MemUsage":  "140.5MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "195MB / 232MB",
+        "PIDs":  "53"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.07%",
+        "Container":  "bench-python-flask-1",
+        "ID":  "b88a5f3a9b06",
+        "MemPerc":  "0.43%",
+        "MemUsage":  "138.2MiB / 31.31GiB",
+        "Name":  "bench-python-flask-1",
+        "NetIO":  "195MB / 232MB",
+        "PIDs":  "53"
+    }
+]

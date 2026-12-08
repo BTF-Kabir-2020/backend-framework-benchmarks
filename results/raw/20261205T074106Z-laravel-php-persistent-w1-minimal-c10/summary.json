@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T074106Z-laravel-php-persistent-w1-minimal-c10",
+    "framework":  "laravel-php-persistent",
+    "workload":  "w1-minimal",
+    "concurrency":  10,
+    "repetitions":  5,
+    "medianRps":  1518,
+    "meanRps":  1521.5,
+    "minRps":  1512.1,
+    "maxRps":  1540.9,
+    "cvPercent":  0.68,
+    "stability":  "stable",
+    "medianP50ms":  6.27,
+    "medianP95ms":  9.04,
+    "medianP99ms":  12.28,
+    "maxErrorsPct":  0
+}

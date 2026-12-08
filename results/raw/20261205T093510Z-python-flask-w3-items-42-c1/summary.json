@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T093510Z-python-flask-w3-items-42-c1",
+    "framework":  "python-flask",
+    "workload":  "w3-items-42",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  786.5,
+    "meanRps":  770.3,
+    "minRps":  725.1,
+    "maxRps":  793.4,
+    "cvPercent":  3.4,
+    "stability":  "stable",
+    "medianP50ms":  1.16,
+    "medianP95ms":  1.89,
+    "medianP99ms":  2.83,
+    "maxErrorsPct":  0
+}

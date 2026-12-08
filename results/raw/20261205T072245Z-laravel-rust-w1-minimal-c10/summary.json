@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T072245Z-laravel-rust-w1-minimal-c10",
+    "framework":  "laravel-rust",
+    "workload":  "w1-minimal",
+    "concurrency":  10,
+    "repetitions":  5,
+    "medianRps":  25938.6,
+    "meanRps":  25969.8,
+    "minRps":  25550.5,
+    "maxRps":  26475.8,
+    "cvPercent":  1.23,
+    "stability":  "stable",
+    "medianP50ms":  0.33,
+    "medianP95ms":  0.73,
+    "medianP99ms":  1.2,
+    "maxErrorsPct":  0
+}

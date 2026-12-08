@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T095947Z-laravel-rust-w2-validate-c50",
+    "framework":  "laravel-rust",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  46917.2,
+    "meanRps":  46394.3,
+    "minRps":  42494.8,
+    "maxRps":  48156.8,
+    "cvPercent":  4.42,
+    "stability":  "stable",
+    "medianP50ms":  0.92,
+    "medianP95ms":  2.15,
+    "medianP99ms":  4.11,
+    "maxErrorsPct":  0
+}

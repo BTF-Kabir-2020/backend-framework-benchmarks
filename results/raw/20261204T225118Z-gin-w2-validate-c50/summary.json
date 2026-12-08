@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T225118Z-gin-w2-validate-c50",
+    "framework":  "gin",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  9798.9,
+    "meanRps":  9761.9,
+    "minRps":  9592.8,
+    "maxRps":  9920.8,
+    "cvPercent":  1.37,
+    "stability":  "stable",
+    "medianP50ms":  4.95,
+    "medianP95ms":  9.92,
+    "medianP99ms":  13.7,
+    "maxErrorsPct":  0
+}

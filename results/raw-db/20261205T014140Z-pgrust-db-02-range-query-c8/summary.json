@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T014140Z-pgrust-db-02-range-query-c8",
+    "engine":  "pgrust",
+    "workload":  "db-02-range-query",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  27268.3,
+    "meanRps":  26742.4,
+    "minRps":  25660.3,
+    "maxRps":  27298.6,
+    "cvPercent":  3.5,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.273,
+    "medianP95ms":  0.466,
+    "medianP99ms":  0.667
+}

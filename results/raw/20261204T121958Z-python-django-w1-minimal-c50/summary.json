@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T121958Z-python-django-w1-minimal-c50",
+    "framework":  "python-django",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2545.8,
+    "meanRps":  2518.9,
+    "minRps":  2392.8,
+    "maxRps":  2558.8,
+    "cvPercent":  2.51,
+    "stability":  "stable",
+    "medianP50ms":  19.49,
+    "medianP95ms":  30.46,
+    "medianP99ms":  36.33,
+    "maxErrorsPct":  0
+}

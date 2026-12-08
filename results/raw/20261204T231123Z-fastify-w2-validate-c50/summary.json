@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T231123Z-fastify-w2-validate-c50",
+    "framework":  "fastify",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  6736.7,
+    "meanRps":  6695.1,
+    "minRps":  6515.2,
+    "maxRps":  6811.3,
+    "cvPercent":  1.54,
+    "stability":  "stable",
+    "medianP50ms":  7.14,
+    "medianP95ms":  8.46,
+    "medianP99ms":  13.75,
+    "maxErrorsPct":  0
+}

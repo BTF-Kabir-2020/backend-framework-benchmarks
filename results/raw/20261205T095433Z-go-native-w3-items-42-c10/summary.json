@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T095433Z-go-native-w3-items-42-c10",
+    "framework":  "go-native",
+    "workload":  "w3-items-42",
+    "concurrency":  10,
+    "repetitions":  5,
+    "medianRps":  1452.8,
+    "meanRps":  1339,
+    "minRps":  1040,
+    "maxRps":  1498.2,
+    "cvPercent":  13.11,
+    "stability":  "unstable",
+    "medianP50ms":  0.87,
+    "medianP95ms":  52.37,
+    "medianP99ms":  57.95,
+    "maxErrorsPct":  0
+}

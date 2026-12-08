@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T105907Z-python-flask-w1-minimal-c50",
+    "framework":  "python-flask",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  3311.9,
+    "meanRps":  3353.6,
+    "minRps":  3238.6,
+    "maxRps":  3526.3,
+    "cvPercent":  3.35,
+    "stability":  "stable",
+    "medianP50ms":  13.92,
+    "medianP95ms":  27.15,
+    "medianP99ms":  38.64,
+    "maxErrorsPct":  0
+}

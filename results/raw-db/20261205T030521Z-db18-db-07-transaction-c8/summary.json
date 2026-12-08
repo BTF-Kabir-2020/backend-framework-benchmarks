@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T030521Z-db18-db-07-transaction-c8",
+    "engine":  "db18",
+    "workload":  "db-07-transaction",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  0,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  71000000,
+    "medianRps":  1913.3,
+    "meanRps":  1897.5,
+    "minRps":  1759.8,
+    "maxRps":  2019.5,
+    "cvPercent":  6.88,
+    "stability":  "unstable",
+    "totalFailedOps":  0,
+    "medianP50ms":  4.145,
+    "medianP95ms":  5.343,
+    "medianP99ms":  7.903
+}

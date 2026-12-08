@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T095106Z-go-native-w1-minimal-c100",
+    "framework":  "go-native",
+    "workload":  "w1-minimal",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  88406.9,
+    "meanRps":  84692.7,
+    "minRps":  75443.1,
+    "maxRps":  90312.2,
+    "cvPercent":  6.89,
+    "stability":  "unstable",
+    "medianP50ms":  0.39,
+    "medianP95ms":  4.93,
+    "medianP99ms":  7.56,
+    "maxErrorsPct":  0
+}

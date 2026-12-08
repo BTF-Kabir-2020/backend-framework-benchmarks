@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-10-analytical",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 31,
+  "failedOps": 0,
+  "requestsPerSec": 2.4,
+  "latencyMs": {
+    "max": 3358.505,
+    "mean": 3192.019,
+    "min": 2788.585,
+    "p50": 3270.57,
+    "p95": 3343.7,
+    "p99": 3358.505
+  },
+  "latencySamples": 31,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T02:14:32Z",
+  "endedUtc": "2026-12-05T02:14:49Z"
+}

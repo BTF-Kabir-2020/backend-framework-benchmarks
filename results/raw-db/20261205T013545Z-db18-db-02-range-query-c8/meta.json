@@ -1,0 +1,22 @@
+﻿{
+    "runId":  "20261205T013545Z-db18-db-02-range-query-c8",
+    "track":  "A",
+    "engine":  "db18",
+    "container":  "bench-db18-1",
+    "network":  "bench_benchnet",
+    "runnerImage":  "bench/dbrunner:latest",
+    "clientLibrary":  "libpq via pgx (CGO disabled), bench/dbrunner",
+    "workload":  "db-02-range-query",
+    "concurrency":  8,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "loadCpuset":  "0-15",
+    "previousCpuset":  "0",
+    "prepared":  true,
+    "dsnRedacted":  "postgres://bench:****@db18:5432/bench",
+    "engineMeta":  "{\r\n  \"default_transaction_isolation\": \"read committed\",\r\n  \"fsync\": \"on\",\r\n  \"full_page_writes\": \"on\",\r\n  \"max_connections\": \"100\",\r\n  \"server_version\": \"18.6\",\r\n  \"shared_buffers\": \"128MB\",\r\n  \"synchronous_commit\": \"on\",\r\n  \"version\": \"PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit\",\r\n  \"work_mem\": \"4MB\"\r\n}",
+    "recordedUtc":  "2026-12-05T01:36:27Z",
+    "psVersion":  "5.1.26100.9818"
+}

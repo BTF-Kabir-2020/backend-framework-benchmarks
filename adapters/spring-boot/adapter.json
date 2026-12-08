@@ -1,0 +1,12 @@
+{
+  "framework": "spring-boot",
+  "version": "3.4.1",
+  "runtime": "OpenJDK 21 (eclipse-temurin:21-jre), embedded Tomcat 10.1",
+  "databaseDriver": "Spring JdbcTemplate over HikariCP, PostgreSQL JDBC driver (version from the Boot BOM), maximum-pool-size=PG_POOL_MAX default 16, auto-commit on",
+  "validationFacility": "manual Jackson tree parse + explicit checks. A typed @RequestBody would let Spring answer 400 with its own message on malformed JSON; the contract requires 422 with a fixed body.",
+  "serialization": "Jackson ObjectMapper with SerializationFeature.ORDER_MAP_ENTRIES_BY_KEYS, returned as byte[] with Content-Type application/json; charset=utf-8",
+  "buildCommand": "mvn -B -DskipTests package (multi-stage: maven:3.9-eclipse-temurin-21)",
+  "runCommand": "java -jar app.jar",
+  "workerModel": "Tomcat NIO with max 200 worker threads, blocking JDBC per request",
+  "notes": "JVM flags are left at the image default plus -XX:+UseG1GC and MaxRAMPercentage=75; no JIT or GC tuning specific to this benchmark, so the number describes an untreated Spring Boot deployment. server.compression.enabled=false and the whitelabel error page is off because the contract compares response bytes."
+}

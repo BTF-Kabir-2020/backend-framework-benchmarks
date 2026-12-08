@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-07-transaction",
+  "kind": "tx",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 0,
+  "preparedStatements": true,
+  "completedOps": 19137,
+  "failedOps": 0,
+  "requestsPerSec": 1913.3,
+  "latencyMs": {
+    "max": 61.065,
+    "mean": 4.168,
+    "min": 2.375,
+    "p50": 4.145,
+    "p95": 5.343,
+    "p99": 8.025
+  },
+  "latencySamples": 19137,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T03:05:33Z",
+  "endedUtc": "2026-12-05T03:05:43Z"
+}

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T230450Z-echo-w2-validate-c50",
+    "framework":  "echo",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  10064,
+    "meanRps":  10044.5,
+    "minRps":  9710.8,
+    "maxRps":  10270.8,
+    "cvPercent":  1.9,
+    "stability":  "stable",
+    "medianP50ms":  4.8,
+    "medianP95ms":  9.6,
+    "medianP99ms":  12.93,
+    "maxErrorsPct":  0
+}

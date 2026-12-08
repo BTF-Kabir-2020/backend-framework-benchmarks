@@ -1,0 +1,86 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "97.77%",
+        "Container":  "bench-axum-1",
+        "ID":  "7e9bb60b3d68",
+        "MemPerc":  "0.02%",
+        "MemUsage":  "7.621MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "266MB / 252MB",
+        "PIDs":  "17",
+        "target":  "bench-axum-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "434.47%",
+        "Container":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "ID":  "cfecff01bfa5",
+        "MemPerc":  "0.11%",
+        "MemUsage":  "36.62MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "NetIO":  "33.8MB / 35.5MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102121Z-axum-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "483.81%",
+        "Container":  "bench-axum-1",
+        "ID":  "7e9bb60b3d68",
+        "MemPerc":  "0.02%",
+        "MemUsage":  "7.27MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "332MB / 315MB",
+        "PIDs":  "17",
+        "target":  "bench-axum-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "426.13%",
+        "Container":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "ID":  "cfecff01bfa5",
+        "MemPerc":  "0.35%",
+        "MemUsage":  "111.2MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "NetIO":  "99.8MB / 105MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102121Z-axum-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "503.18%",
+        "Container":  "bench-axum-1",
+        "ID":  "7e9bb60b3d68",
+        "MemPerc":  "0.02%",
+        "MemUsage":  "7.543MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "405MB / 385MB",
+        "PIDs":  "17",
+        "target":  "bench-axum-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "321.92%",
+        "Container":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "ID":  "cfecff01bfa5",
+        "MemPerc":  "0.75%",
+        "MemUsage":  "239.8MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102121Z-axum-w1-minimal-c50",
+        "NetIO":  "167MB / 176MB",
+        "PIDs":  "9",
+        "target":  "bench-load-20261205T102121Z-axum-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-axum-1",
+        "ID":  "7e9bb60b3d68",
+        "MemPerc":  "0.01%",
+        "MemUsage":  "4.773MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "438MB / 417MB",
+        "PIDs":  "17",
+        "target":  "bench-axum-1"
+    }
+]

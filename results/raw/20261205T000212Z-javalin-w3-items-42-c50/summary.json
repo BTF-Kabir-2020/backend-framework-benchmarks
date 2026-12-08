@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T000212Z-javalin-w3-items-42-c50",
+    "framework":  "javalin",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  4865.9,
+    "meanRps":  4845.2,
+    "minRps":  4730.3,
+    "maxRps":  4988.8,
+    "cvPercent":  1.87,
+    "stability":  "stable",
+    "medianP50ms":  3.89,
+    "medianP95ms":  50.64,
+    "medianP99ms":  58.86,
+    "maxErrorsPct":  0
+}

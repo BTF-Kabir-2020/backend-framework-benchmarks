@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T084204Z-nextjs-w3-items-42-c100",
+    "framework":  "nextjs",
+    "workload":  "w3-items-42",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  523.2,
+    "meanRps":  523.1,
+    "minRps":  515.3,
+    "maxRps":  529.7,
+    "cvPercent":  0.91,
+    "stability":  "stable",
+    "medianP50ms":  179.36,
+    "medianP95ms":  223.15,
+    "medianP99ms":  922.23,
+    "maxErrorsPct":  0
+}

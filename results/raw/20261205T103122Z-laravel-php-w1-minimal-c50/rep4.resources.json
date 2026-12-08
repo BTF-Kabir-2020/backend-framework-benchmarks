@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "49.41%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "163.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "210MB / 272MB",
+        "PIDs":  "81",
+        "target":  "bench-laravel-php-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "2.14%",
+        "Container":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50",
+        "ID":  "50d6e971030d",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.012MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50",
+        "NetIO":  "174kB / 112kB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "97.61%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "163.9MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "210MB / 273MB",
+        "PIDs":  "82",
+        "target":  "bench-laravel-php-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "2.14%",
+        "Container":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50",
+        "ID":  "50d6e971030d",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.305MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50",
+        "NetIO":  "503kB / 291kB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T103122Z-laravel-php-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "100.23%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "164MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "210MB / 273MB",
+        "PIDs":  "82",
+        "target":  "bench-laravel-php-1"
+    }
+]

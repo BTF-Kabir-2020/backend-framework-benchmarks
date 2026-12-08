@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "53.45%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.41GB / 4.49GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.17%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "71ded222f74c",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.84MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "6.65MB / 6.5MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "99.85%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.274GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.42GB / 4.5GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.61%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "71ded222f74c",
+        "MemPerc":  "0.08%",
+        "MemUsage":  "24.97MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "18MB / 17.6MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "100.28%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.274GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.43GB / 4.51GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    }
+]

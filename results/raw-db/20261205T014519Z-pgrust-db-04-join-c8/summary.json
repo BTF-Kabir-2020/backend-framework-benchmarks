@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T014519Z-pgrust-db-04-join-c8",
+    "engine":  "pgrust",
+    "workload":  "db-04-join",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "single-core",
+    "cpuSet":  "0",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  4471.1,
+    "meanRps":  4485.3,
+    "minRps":  4462.3,
+    "maxRps":  4522.5,
+    "cvPercent":  0.72,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  1.629,
+    "medianP95ms":  3.427,
+    "medianP99ms":  5.774
+}

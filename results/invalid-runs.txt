@@ -1,0 +1,41 @@
+﻿# Runs kept on disk but excluded from every table, with the reason.
+# Written by hand, read by scripts/build-tables.ps1. Nothing is deleted.
+# Cut-off: W3 runs at or after 20261205T085232Z were measured while every adapter
+# was up, so their idle pools exhausted PostgreSQL's connection limit.
+# Evidence: results/diagnostics/2026-12-04-connection-exhaustion.md
+
+20261205T085232Z-spring-boot-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T085818Z-javalin-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T085926Z-javalin-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T090036Z-javalin-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T090144Z-javalin-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T090726Z-vertx-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T090834Z-vertx-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T090942Z-vertx-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T091050Z-vertx-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T091632Z-python-fastapi-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T091740Z-python-fastapi-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T091853Z-python-fastapi-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T092008Z-python-fastapi-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T092557Z-python-django-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T092705Z-python-django-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T092815Z-python-django-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T092926Z-python-django-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T093510Z-python-flask-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T093618Z-python-flask-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T093726Z-python-flask-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T093834Z-python-flask-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T094416Z-astro-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T094525Z-astro-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T094633Z-astro-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T094741Z-astro-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T095325Z-go-native-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T095433Z-go-native-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T095541Z-go-native-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T095649Z-go-native-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T100235Z-hyper-w3-items-42-c1  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T100344Z-hyper-w3-items-42-c10  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T100452Z-hyper-w3-items-42-c100  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T100605Z-hyper-w3-items-42-c200  # W3 measured with all adapters running; PostgreSQL hit max_connections (methodology section 9). Superseded by the isolated W3 run of the same configuration.
+20261205T101920Z-axum-w1-minimal-c10  # smoke test of the resource sampler, 1 rep, 5 s; the 5-repetition c=10 cell is the real one
+20261205T102029Z-axum-w1-minimal-c10  # smoke test of the resource sampler, 1 rep, 5 s; the 5-repetition c=10 cell is the real one

@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-01-point-lookup",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 130485,
+  "failedOps": 0,
+  "requestsPerSec": 13047.6,
+  "latencyMs": {
+    "max": 8.361,
+    "mean": 0.61,
+    "min": 0.095,
+    "p50": 0.558,
+    "p95": 1.01,
+    "p99": 1.666
+  },
+  "latencySamples": 130485,
+  "engineVersion": "PostgreSQL 18.6 (pgrust 0.4-beta, build 20911cc) on x86_64-unknown-linux-gnu, 64-bit",
+  "startedUtc": "2026-12-05T01:40:58Z",
+  "endedUtc": "2026-12-05T01:41:11Z"
+}

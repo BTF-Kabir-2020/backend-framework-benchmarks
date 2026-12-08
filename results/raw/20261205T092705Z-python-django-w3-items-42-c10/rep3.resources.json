@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "310.90%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "177MB / 270MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "439.63%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186.4MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "178MB / 271MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "441.58%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186.1MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "179MB / 272MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "442.55%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "180MB / 274MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "444.81%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186.4MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "181MB / 275MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "70.51%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "184MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "181MB / 276MB",
+        "PIDs":  "37"
+    }
+]

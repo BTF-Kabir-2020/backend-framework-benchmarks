@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "294.21%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "184.8MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "173MB / 264MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "424.90%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.1MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "174MB / 265MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "427.75%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.3MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "175MB / 266MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "430.20%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.9MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "176MB / 267MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "425.46%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "185.8MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "177MB / 269MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "58.43%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "183.1MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "177MB / 269MB",
+        "PIDs":  "37"
+    }
+]

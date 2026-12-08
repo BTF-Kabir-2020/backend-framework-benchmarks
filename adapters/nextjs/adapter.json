@@ -1,0 +1,14 @@
+﻿{
+    "framework":  "nextjs",
+    "version":  "16.5.0",
+    "runtime":  "node 22, production build, output: standalone",
+    "databaseDriver":  "pg 8.23.1, Pool max 64",
+    "validationFacility":  "manual checks in the route handler (Route Handlers ship no validator)",
+    "buildCommand":  "next build",
+    "runCommand":  "node server.js (standalone)",
+    "serverBinding":  "0.0.0.0:$PORT (default 8080), HOSTNAME=0.0.0.0",
+    "category":  "full-stack JavaScript",
+    "notes":  "Reported as its own category: a Route Handler runs inside the Next.js server runtime with framework routing, not a standalone API framework. It is never merged into a direct API-framework ranking without this note. `dynamic = force-dynamic` on every handler prevents static evaluation; poweredByHeader is disabled.",
+    "serialization":  "NextResponse.json of object literals written in canonical key order; insertion order is the guarantee.",
+    "workerModel":  "Next standalone server: one Node process, async route handlers; pg pool max 64."
+}

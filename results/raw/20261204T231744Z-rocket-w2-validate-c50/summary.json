@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T231744Z-rocket-w2-validate-c50",
+    "framework":  "rocket",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  7858.5,
+    "meanRps":  7870,
+    "minRps":  7739.6,
+    "maxRps":  8074.8,
+    "cvPercent":  1.43,
+    "stability":  "stable",
+    "medianP50ms":  4.54,
+    "medianP95ms":  9.9,
+    "medianP99ms":  60.36,
+    "maxErrorsPct":  0
+}

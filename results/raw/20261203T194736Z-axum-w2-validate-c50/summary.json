@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261203T194736Z-axum-w2-validate-c50",
+    "framework":  "axum",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  3,
+    "medianRps":  99016.1,
+    "meanRps":  100843.1,
+    "minRps":  97753.3,
+    "maxRps":  105759.8,
+    "cvPercent":  3.49,
+    "stability":  "stable",
+    "medianP50ms":  0.4,
+    "medianP95ms":  1.17,
+    "medianP99ms":  1.8,
+    "maxErrorsPct":  0
+}

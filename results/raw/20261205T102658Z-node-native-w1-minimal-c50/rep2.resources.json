@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "52.84%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.18%",
+        "MemUsage":  "58.9MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "878MB / 1.09GB",
+        "PIDs":  "11",
+        "target":  "bench-node-native-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "48.47%",
+        "Container":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50",
+        "ID":  "49847b6fc9ac",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.69MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50",
+        "NetIO":  "5.15MB / 4.2MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.40%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.18%",
+        "MemUsage":  "57.95MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "886MB / 1.1GB",
+        "PIDs":  "11",
+        "target":  "bench-node-native-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "50.40%",
+        "Container":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50",
+        "ID":  "49847b6fc9ac",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "21.18MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50",
+        "NetIO":  "14.7MB / 12MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102658Z-node-native-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "99.19%",
+        "Container":  "bench-node-native-1",
+        "ID":  "781124f9a724",
+        "MemPerc":  "0.18%",
+        "MemUsage":  "57.73MiB / 31.31GiB",
+        "Name":  "bench-node-native-1",
+        "NetIO":  "894MB / 1.11GB",
+        "PIDs":  "11",
+        "target":  "bench-node-native-1"
+    }
+]

@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T042732Z-db18-db-01-point-lookup-c4",
+    "engine":  "db18",
+    "workload":  "db-01-point-lookup",
+    "concurrency":  4,
+    "reps":  1,
+    "durationSeconds":  5,
+    "warmupSeconds":  2,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  12947.1,
+    "meanRps":  12947.1,
+    "minRps":  12947.1,
+    "maxRps":  12947.1,
+    "cvPercent":  null,
+    "stability":  "unknown",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.299,
+    "medianP95ms":  0.405,
+    "medianP99ms":  0.479
+}

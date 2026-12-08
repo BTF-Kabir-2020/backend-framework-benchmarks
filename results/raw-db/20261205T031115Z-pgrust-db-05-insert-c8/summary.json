@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T031115Z-pgrust-db-05-insert-c8",
+    "engine":  "pgrust",
+    "workload":  "db-05-insert",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  0,
+    "cpuMode":  "single-core",
+    "cpuSet":  "0",
+    "prepared":  true,
+    "writeBase":  82000000,
+    "medianRps":  1598.7,
+    "meanRps":  1626,
+    "minRps":  1560.4,
+    "maxRps":  1719,
+    "cvPercent":  5.09,
+    "stability":  "unstable",
+    "totalFailedOps":  0,
+    "medianP50ms":  3.886,
+    "medianP95ms":  9.036,
+    "medianP99ms":  40.008
+}

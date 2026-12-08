@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T104230Z-fastify-w1-minimal-c50",
+    "framework":  "fastify",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  8475.5,
+    "meanRps":  8299.6,
+    "minRps":  7824,
+    "maxRps":  8679,
+    "cvPercent":  4.42,
+    "stability":  "stable",
+    "medianP50ms":  5.51,
+    "medianP95ms":  7.88,
+    "medianP99ms":  11.21,
+    "maxErrorsPct":  0
+}

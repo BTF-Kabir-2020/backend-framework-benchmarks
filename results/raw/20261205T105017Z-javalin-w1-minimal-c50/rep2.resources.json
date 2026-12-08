@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "596.55%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.269GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.61GB / 3.69GB",
+        "PIDs":  "153",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "461.67%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "ae7778a0e879",
+        "MemPerc":  "0.18%",
+        "MemUsage":  "57.86MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "51.6MB / 51.1MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "858.60%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.268GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.69GB / 3.76GB",
+        "PIDs":  "153",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "464.52%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "ae7778a0e879",
+        "MemPerc":  "0.37%",
+        "MemUsage":  "120.1MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "132MB / 130MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "892.62%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.05%",
+        "MemUsage":  "1.268GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "3.78GB / 3.85GB",
+        "PIDs":  "153",
+        "target":  "bench-javalin-1"
+    }
+]

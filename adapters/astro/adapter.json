@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "astro",
+    "version":  "5.18.2 (@astrojs/node 9.5.5, resolved from astro@^5 and @astrojs/node@^9 at build time)",
+    "runtime":  "node 22 (node:22-bookworm-slim), @astrojs/node standalone server",
+    "databaseDriver":  "pg (node-postgres) Pool, max = PG_POOL_MAX default 16",
+    "validationFacility":  "manual JSON.parse + explicit checks: Astro would otherwise surface a parse failure as a framework error response, and the contract requires 422 with a fixed body",
+    "serialization":  "custom stable serializer that sorts object keys by ascending byte order, because JSON.stringify preserves insertion order and a reordered literal would silently break byte identity",
+    "buildCommand":  "npm install \u0026\u0026 npm run build (astro build, output server, adapter node standalone)",
+    "runCommand":  "node ./dist/server/entry.mjs",
+    "workerModel":  "one Node process, async I/O; concurrency comes from the event loop and the pg pool",
+    "notes":  "This is a server-rendered site framework, not a bare HTTP router, and the report must say so: its request path includes the SSR runtime. Endpoints are Astro API routes (src/pages/**/*.ts) with prerender disabled. The standalone server is used rather than `astro preview` so the measurement does not include a dev/preview harness."
+}

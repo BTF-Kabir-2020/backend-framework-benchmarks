@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-03-aggregation",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 383,
+  "failedOps": 0,
+  "requestsPerSec": 37.5,
+  "latencyMs": {
+    "max": 427.282,
+    "mean": 211.071,
+    "min": 128.095,
+    "p50": 146.227,
+    "p95": 364.262,
+    "p99": 386.683
+  },
+  "latencySamples": 383,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T01:37:28Z",
+  "endedUtc": "2026-12-05T01:37:41Z"
+}

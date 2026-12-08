@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 19MB",
+        "CPUPerc":  "52.74%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.49GB / 4.57GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "71.60%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "e7d2f2fe137a",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.61MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "6.54MB / 6.39MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 19MB",
+        "CPUPerc":  "100.35%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.274GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.5GB / 4.58GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "68.84%",
+        "Container":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "ID":  "e7d2f2fe137a",
+        "MemPerc":  "0.08%",
+        "MemUsage":  "24.94MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50",
+        "NetIO":  "17.9MB / 17.5MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105127Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 19MB",
+        "CPUPerc":  "99.41%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.274GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.51GB / 4.59GB",
+        "PIDs":  "151",
+        "target":  "bench-javalin-1"
+    }
+]

@@ -1,0 +1,81 @@
+NOTICE
+
+This repository contains benchmark harness code written for this project, and
+it builds, runs, or pulls the following third-party components. None of them is
+vendored into this repository as source; each is obtained by a pinned package
+manager version, a pinned image tag, or a pinned commit.
+
+Frameworks and runtimes, all under their own licenses
+-----------------------------------------------------
+
+  Laravel Rust            MIT      pinned to commit dbacbfa (no tagged release)
+  Axum                    MIT      0.8
+  Rocket                  MIT OR Apache-2.0   0.5.4
+                                   (dual: LICENSE-MIT and LICENSE-APACHE are both
+                                   present upstream; GitHub's API reports
+                                   NOASSERTION because SPDX is not parsed from a
+                                   dual-license tree)
+  Laravel (PHP)           MIT      laravel/framework 12.75.0
+  Gin                     MIT      v1.12.0
+  Fiber                   MIT      v2.52.16
+  Echo                    MIT      v4.16.6
+  Express                 MIT      5.3
+  Fastify                 MIT      5.12.8
+  Next.js                 MIT      16.5.0
+  Astro                   MIT      astro ^5, @astrojs/node ^9
+  Spring Boot             Apache-2.0   3.4.1
+  Javalin                 Apache-2.0   6.4.0
+  Vert.x                  Apache-2.0 / EPL-2.0   4.5.11
+  FastAPI                 MIT      0.115.6
+  Django                  BSD-3-Clause   5.2.6
+  Flask                   BSD-3-Clause   3.1.0
+  PostgreSQL JDBC driver  BSD-2-Clause
+  HikariCP                Apache-2.0   6.2.1
+  SCRAM (ongres)          BSD-2-Clause   2.1  (com.ongres.scram:client and
+                                   :common — required because SCRAM is an
+                                   optional dependency of vertx-pg-client and
+                                   PostgreSQL 17 authenticates with
+                                   SCRAM-SHA-256 by default)
+  psycopg / psycopg_pool   LGPL-3.0 (with exceptions)   3.2.3 / 3.2.4
+  asyncpg                 Apache-2.0   0.30.0
+  uvicorn                 BSD-3-Clause   0.34.0
+  gunicorn                MIT      23.0.0
+  node-postgres (pg)      MIT      8.x
+  oha                     MIT      1.17.0  (load generator)
+
+Database engines
+----------------
+
+  PostgreSQL              PostgreSQL License
+                          postgres:17-alpine  (backend track, Track B)
+                          postgres:18.6-alpine (database track, Tracks A and C)
+
+  PGRust                  AGPL-3.0
+                          malisper/pgrust:v0.4-beta
+                          EXPERIMENTAL, PRE-PRODUCTION. It is pulled as a
+                          container image for measurement only and is NOT
+                          vendored, linked, modified, or redistributed by this
+                          project. No result in this repository is a production
+                          recommendation for PGRust.
+
+  pgrcolumnar             same terms as PGRust. Used only in a separately
+                          labelled experiment and never folded into the
+                          row-table comparison.
+
+Base images
+-----------
+
+  Debian bookworm, Alpine, Ubuntu, Eclipse Temurin (OpenJDK 21), Maven,
+  CPython 3.12, Node.js 22, and the Rust toolchain images are used as published
+  base layers under their own licenses.
+
+Sources and attribution
+-----------------------
+
+  The "18x" figure discussed in README §8 is
+  quoted from Laravel's own blog post, laravel.com/blog/laravel-rust-benchmark,
+  published 2026-12-01. It is attributed there and analysed here; it is not a
+  result of this project.
+
+This project is not affiliated with Laravel, the Rust Foundation, PostgreSQL,
+or any framework vendor named above.

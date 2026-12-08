@@ -1,0 +1,13 @@
+﻿{
+    "framework":  "gin",
+    "version":  "1.12.0",
+    "runtime":  "go 1.26 (static binary, distroless base)",
+    "databaseDriver":  "database/sql over pgx v5.13.0 stdlib, max 64 connections",
+    "validationFacility":  "manual checks after gin.ShouldBindJSON (binding tags deliberately not used: they would run go-playground/validator, a different code path from every other adapter)",
+    "buildCommand":  "go build -trimpath -ldflags=\"-s -w\"",
+    "runCommand":  "/adapter",
+    "serverBinding":  "0.0.0.0:$PORT (default 8080)",
+    "notes":  "gin.New() is used instead of gin.Default() because the default installs a per-request access logger; the contract requires access logging off during measurement.",
+    "serialization":  "gin.Context.JSON over response structs: encoding/json emits struct fields in declaration order, which is the canonical key order.",
+    "workerModel":  "one Go process, net/http server, one goroutine per request; GOMAXPROCS = all logical CPUs."
+}

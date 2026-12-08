@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "479kB / 0B",
+        "CPUPerc":  "40.83%",
+        "Container":  "bench-astro-1",
+        "ID":  "4581cbbb905d",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "163.6MiB / 31.31GiB",
+        "Name":  "bench-astro-1",
+        "NetIO":  "189MB / 245MB",
+        "PIDs":  "11",
+        "target":  "bench-astro-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "16.81%",
+        "Container":  "bench-load-20261205T110118Z-astro-w1-minimal-c50",
+        "ID":  "5adfde6687b9",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.06MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110118Z-astro-w1-minimal-c50",
+        "NetIO":  "1.42MB / 1.05MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110118Z-astro-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "479kB / 0B",
+        "CPUPerc":  "107.12%",
+        "Container":  "bench-astro-1",
+        "ID":  "4581cbbb905d",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "162.9MiB / 31.31GiB",
+        "Name":  "bench-astro-1",
+        "NetIO":  "191MB / 248MB",
+        "PIDs":  "11",
+        "target":  "bench-astro-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "17.05%",
+        "Container":  "bench-load-20261205T110118Z-astro-w1-minimal-c50",
+        "ID":  "5adfde6687b9",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.45MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T110118Z-astro-w1-minimal-c50",
+        "NetIO":  "4.11MB / 3.03MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T110118Z-astro-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "479kB / 0B",
+        "CPUPerc":  "105.86%",
+        "Container":  "bench-astro-1",
+        "ID":  "4581cbbb905d",
+        "MemPerc":  "0.51%",
+        "MemUsage":  "162.7MiB / 31.31GiB",
+        "Name":  "bench-astro-1",
+        "NetIO":  "193MB / 250MB",
+        "PIDs":  "11",
+        "target":  "bench-astro-1"
+    }
+]

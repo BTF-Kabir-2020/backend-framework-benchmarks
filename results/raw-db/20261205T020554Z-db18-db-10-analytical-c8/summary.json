@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T020554Z-db18-db-10-analytical-c8",
+    "engine":  "db18",
+    "workload":  "db-10-analytical",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  13,
+    "meanRps":  13,
+    "minRps":  12.8,
+    "maxRps":  13.2,
+    "cvPercent":  1.54,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  591.721,
+    "medianP95ms":  722.707,
+    "medianP99ms":  749.613
+}

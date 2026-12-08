@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T103910Z-echo-w1-minimal-c50",
+    "framework":  "echo",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  75084.1,
+    "meanRps":  75865.4,
+    "minRps":  73498,
+    "maxRps":  78090.6,
+    "cvPercent":  2.29,
+    "stability":  "stable",
+    "medianP50ms":  0.25,
+    "medianP95ms":  2.76,
+    "medianP99ms":  4.47,
+    "maxErrorsPct":  0
+}

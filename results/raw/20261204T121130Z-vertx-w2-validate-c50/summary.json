@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T121130Z-vertx-w2-validate-c50",
+    "framework":  "vertx",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  12644.6,
+    "meanRps":  12732.2,
+    "minRps":  12362.1,
+    "maxRps":  13476.8,
+    "cvPercent":  3.1,
+    "stability":  "stable",
+    "medianP50ms":  3.57,
+    "medianP95ms":  6.06,
+    "medianP99ms":  8.15,
+    "maxErrorsPct":  0
+}

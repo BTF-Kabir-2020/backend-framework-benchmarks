@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.6MB",
+        "CPUPerc":  "53.13%",
+        "Container":  "bench-vertx-1",
+        "ID":  "85d69235832e",
+        "MemPerc":  "1.66%",
+        "MemUsage":  "532.8MiB / 31.31GiB",
+        "Name":  "bench-vertx-1",
+        "NetIO":  "1.17GB / 1.02GB",
+        "PIDs":  "32",
+        "target":  "bench-vertx-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "89.43%",
+        "Container":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50",
+        "ID":  "ea63e1b65589",
+        "MemPerc":  "0.06%",
+        "MemUsage":  "20.05MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50",
+        "NetIO":  "8.2MB / 9.82MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.6MB",
+        "CPUPerc":  "99.15%",
+        "Container":  "bench-vertx-1",
+        "ID":  "85d69235832e",
+        "MemPerc":  "1.66%",
+        "MemUsage":  "532.5MiB / 31.31GiB",
+        "Name":  "bench-vertx-1",
+        "NetIO":  "1.18GB / 1.03GB",
+        "PIDs":  "32",
+        "target":  "bench-vertx-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "91.90%",
+        "Container":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50",
+        "ID":  "ea63e1b65589",
+        "MemPerc":  "0.11%",
+        "MemUsage":  "34.04MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50",
+        "NetIO":  "21.9MB / 26.3MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105338Z-vertx-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.6MB",
+        "CPUPerc":  "99.52%",
+        "Container":  "bench-vertx-1",
+        "ID":  "85d69235832e",
+        "MemPerc":  "1.66%",
+        "MemUsage":  "532.3MiB / 31.31GiB",
+        "Name":  "bench-vertx-1",
+        "NetIO":  "1.2GB / 1.05GB",
+        "PIDs":  "32",
+        "target":  "bench-vertx-1"
+    }
+]

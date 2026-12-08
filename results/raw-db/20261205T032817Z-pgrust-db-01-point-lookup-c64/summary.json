@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T032817Z-pgrust-db-01-point-lookup-c64",
+    "engine":  "pgrust",
+    "workload":  "db-01-point-lookup",
+    "concurrency":  64,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  75053.6,
+    "meanRps":  75321.2,
+    "minRps":  74510.3,
+    "maxRps":  76399.7,
+    "cvPercent":  1.29,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.626,
+    "medianP95ms":  2.141,
+    "medianP99ms":  3.703
+}

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T055127Z-axum-w3-items-42-c200",
+    "framework":  "axum",
+    "workload":  "w3-items-42",
+    "concurrency":  200,
+    "repetitions":  5,
+    "medianRps":  4393.2,
+    "meanRps":  4381.1,
+    "minRps":  4317.6,
+    "maxRps":  4445.8,
+    "cvPercent":  1.19,
+    "stability":  "stable",
+    "medianP50ms":  41.3,
+    "medianP95ms":  85.47,
+    "medianP99ms":  104.8,
+    "maxErrorsPct":  0
+}

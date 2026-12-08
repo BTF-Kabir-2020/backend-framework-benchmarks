@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T030705Z-pgrust-db-07-transaction-c8",
+    "engine":  "pgrust",
+    "workload":  "db-07-transaction",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  0,
+    "cpuMode":  "single-core",
+    "cpuSet":  "0",
+    "prepared":  true,
+    "writeBase":  74000000,
+    "medianRps":  912.7,
+    "meanRps":  894.1,
+    "minRps":  854.9,
+    "maxRps":  914.8,
+    "cvPercent":  3.8,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  7.109,
+    "medianP95ms":  14.426,
+    "medianP99ms":  50.09
+}

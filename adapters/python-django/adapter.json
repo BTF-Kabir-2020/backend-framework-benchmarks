@@ -1,0 +1,13 @@
+﻿{
+    "framework":  "python-django",
+    "version":  "5.2.6",
+    "runtime":  "python 3.12 (python:3.12-slim-bookworm), gunicorn 23.0.0 with gthread workers",
+    "databaseDriver":  "psycopg 3.2.3 via Django\u0027s own connection layer, CONN_MAX_AGE=None (persistent), raw cursor",
+    "validationFacility":  "manual json.loads + explicit type checks. Django\u0027s validation facility is forms, and a form failure returns an HTML error page; the contract requires a JSON 422 body, so manual validation is used and recorded.",
+    "ormCaching":  "disabled by not using the ORM for w3. QuerySets keep an identity map and can serve a repeated primary-key read from cache; the contract forbids that, so the handler executes a parameterized SQL statement through connection.cursor() on every request.",
+    "serialization":  "json.dumps(sort_keys=True, separators=(\u0027,\u0027, \u0027:\u0027)) -\u003e UTF-8 bytes",
+    "buildCommand":  "docker build (pip install --no-cache-dir -r requirements.txt)",
+    "runCommand":  "gunicorn wsgi:application --bind 0.0.0.0:8080 --workers 4 --worker-class gthread --threads 8 --keep-alive 65",
+    "workerModel":  "4 gthread workers x 8 threads = 32 concurrent request slots",
+    "notes":  "INSTALLED_APPS and MIDDLEWARE are empty: no sessions, no CSRF, no messages. The other adapters also run without a middleware stack, so leaving Django\u0027s defaults on would compare a full CMS framework against bare routers."
+}

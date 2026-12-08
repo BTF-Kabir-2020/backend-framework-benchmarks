@@ -1,0 +1,39 @@
+﻿{
+    "framework":  "laravel-php-persistent",
+    "version":  "12.75.0 (pinned exactly in composer.json, inherited from the baseline build context)",
+    "variantOf":  "laravel-php",
+    "variantDifference":  "config/database.php sets \u0027options\u0027 =\u003e [PDO::ATTR_PERSISTENT =\u003e true] when DB_PERSISTENT=true. Every other setting, every file, and the image build are identical to the baseline. Unset, the same expression evaluates to [] and the baseline path is unchanged.",
+    "why":  "W3 on the baseline sits at a fraction of the same stack\u0027s W1 rate (382 vs 1,676 req/s all-core). Before this variant was correct, a first attempt set a top-level \u0027persistent\u0027 =\u003e true config key. Measurement showed the flag had no effect: 205 new PostgreSQL sessions for 200 sequential requests, i.e. 1.025 connections per request, indistinguishable from the baseline\u0027s 1.020. Laravel 12\u0027s PostgresConnector ignores that key - Connector::getOptions() merges only $config[\u0027options\u0027] into the PDO option array. The variant now sets PDO::ATTR_PERSISTENT inside \u0027options\u0027, which is the only path to PDO.",
+    "measuredEffect":  {
+                           "procedure":  "200 sequential requests to /w3/items/42, oha -n 200 -c 1, pg_stat_database deltas around the run",
+                           "baseline":  {
+                                            "connectionsPerRequest":  1.02,
+                                            "statementsPerRequest":  7.03,
+                                            "rps":  53.44
+                                        },
+                           "variant":  {
+                                           "connectionsPerRequest":  0.085,
+                                           "statementsPerRequest":  2.98,
+                                           "rps":  139.97
+                                       },
+                           "note":  "The variant keeps one connection per php-fpm child instead of opening one per request. Statements per request drop from 7.03 to 2.98 because the per-connection \u0027set search_path\u0027 and its two DEALLOCATE statements are no longer paid on every request."
+                       },
+    "whatTheRequestActuallyCosts":  [
+                                        "new PostgreSQL backend: postmaster fork + SCRAM-SHA-256 authentication",
+                                        "set search_path to \"public\" (parse, bind, execute)",
+                                        "DEALLOCATE pdo_stmt_00000001",
+                                        "SELECT id, name, email, to_char(...) FROM items WHERE id = $1 (parse, bind, execute)",
+                                        "DEALLOCATE pdo_stmt_00000002"
+                                    ],
+    "runtime":  "php 8.2-fpm-bookworm + nginx 1.22 (Debian)",
+    "databaseDriver":  "pdo_pgsql with PDO::ATTR_PERSISTENT, Laravel query builder / DB facade",
+    "validationFacility":  "manual json_decode + explicit checks (Laravel Validator not used: its 422 body differs from the contract)",
+    "buildCommand":  "composer install --no-dev --no-scripts --prefer-dist",
+    "runCommand":  "php-fpm -D \u0026\u0026 nginx -g \u0027daemon off;\u0027",
+    "serverBinding":  "nginx listen 8080, php-fpm 127.0.0.1:9000",
+    "phpFpmPool":  "pm=dynamic, max_children=64, start_servers=16, min_spare=8, max_spare=32, max_requests=0",
+    "poolCeilingWarning":  "With max_children=64 and persistent connections the pool can hold up to 64 PostgreSQL backends open at once. PostgreSQL max_connections defaults to 100 here. The measured cell records open connections, and the pool size is never silently raised to make a number look better.",
+    "notes":  "This is a labelled configuration variant of the baseline, not a framework. It is reported separately and never replaces the baseline row. Its raw runs are in results/raw/ under framework=laravel-php-persistent.",
+    "serialization":  "response()-\u003ejson() of PHP arrays built in canonical key order; PHP preserves array insertion order, so the literal order is the guarantee.",
+    "workerModel":  "nginx in front of php-fpm with pm=dynamic, max_children=64; persistent PDO connections are reused across requests."
+}

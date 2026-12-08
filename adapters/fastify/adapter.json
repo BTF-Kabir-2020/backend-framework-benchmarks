@@ -1,0 +1,13 @@
+﻿{
+    "framework":  "fastify",
+    "version":  "5.12.8",
+    "runtime":  "node 22 (bookworm-slim)",
+    "databaseDriver":  "pg 8.23.1, Pool max 64",
+    "validationFacility":  "manual checks in the handler (Fastify\u0027s JSON Schema validation not enabled: it would run a different code path from the other adapters)",
+    "buildCommand":  "npm install --omit=dev",
+    "runCommand":  "node server.js",
+    "serverBinding":  "0.0.0.0:$PORT (default 8080)",
+    "notes":  "Fastify\u0027s own 400 for a malformed JSON body is remapped to the contract\u0027s 422 in setErrorHandler. logger:false and disableRequestLogging:true keep access logging off.",
+    "serialization":  "reply.send of object literals written in canonical key order; insertion order is the guarantee.",
+    "workerModel":  "one Node process, single event loop; pg pool max 64."
+}

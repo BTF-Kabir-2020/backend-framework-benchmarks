@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T232052Z-nextjs-w2-validate-c50",
+    "framework":  "nextjs",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  627.6,
+    "meanRps":  636.6,
+    "minRps":  613.8,
+    "maxRps":  679.6,
+    "cvPercent":  3.89,
+    "stability":  "stable",
+    "medianP50ms":  75.2,
+    "medianP95ms":  96.96,
+    "medianP99ms":  109.45,
+    "maxErrorsPct":  0
+}

@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "267.57%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "22.59MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "5.05GB / 79.5GB",
+        "PIDs":  "18",
+        "target":  "bench-laravel-rust-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "299.99%",
+        "Container":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50",
+        "ID":  "cd0780abc18f",
+        "MemPerc":  "0.10%",
+        "MemUsage":  "32.84MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50",
+        "NetIO":  "482MB / 30.6MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "782.07%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "21.76MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "5.1GB / 80.3GB",
+        "PIDs":  "18",
+        "target":  "bench-laravel-rust-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "277.10%",
+        "Container":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50",
+        "ID":  "cd0780abc18f",
+        "MemPerc":  "0.19%",
+        "MemUsage":  "60.5MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50",
+        "NetIO":  "1.37GB / 86.8MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T102804Z-laravel-rust-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "760.60%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.07%",
+        "MemUsage":  "21.54MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "5.16GB / 81.2GB",
+        "PIDs":  "18",
+        "target":  "bench-laravel-rust-1"
+    }
+]

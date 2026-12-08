@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "python-flask",
+    "version":  "3.1.0",
+    "runtime":  "python 3.12 (python:3.12-slim-bookworm), gunicorn 23.0.0 with gthread workers",
+    "databaseDriver":  "psycopg 3.2.3 with psycopg_pool 3.2.4 (min_size=1, max_size=PG_POOL_MAX default 16), autocommit",
+    "validationFacility":  "manual json.loads + explicit type checks (Flask\u0027s default error handling turns a parse failure into 400; the contract requires 422)",
+    "serialization":  "json.dumps(sort_keys=True, separators=(\u0027,\u0027, \u0027:\u0027)) -\u003e UTF-8 bytes",
+    "buildCommand":  "docker build (pip install --no-cache-dir -r requirements.txt)",
+    "runCommand":  "gunicorn app:app --bind 0.0.0.0:8080 --workers 4 --worker-class gthread --threads 8 --keep-alive 65",
+    "workerModel":  "4 gthread workers x 8 threads = 32 concurrent request slots",
+    "notes":  "No Flask extensions, no middleware. The pool is opened at import with wait=True so a request never pays connection setup after the first. w3 executes a parameterized statement on every request."
+}

@@ -1,0 +1,23 @@
+﻿{
+  "workload": "db-02-range-query",
+  "kind": "single",
+  "concurrency": 8,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 230893,
+  "failedOps": 0,
+  "requestsPerSec": 23088.3,
+  "latencyMs": {
+    "max": 3.587,
+    "mean": 0.344,
+    "min": 0.126,
+    "p50": 0.326,
+    "p95": 0.522,
+    "p99": 0.718
+  },
+  "latencySamples": 230893,
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T01:36:00Z",
+  "endedUtc": "2026-12-05T01:36:13Z"
+}

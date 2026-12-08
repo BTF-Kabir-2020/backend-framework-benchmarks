@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T071341Z-node-native-w1-minimal-c10",
+    "framework":  "node-native",
+    "workload":  "w1-minimal",
+    "concurrency":  10,
+    "repetitions":  5,
+    "medianRps":  9707.2,
+    "meanRps":  9699,
+    "minRps":  9532.1,
+    "maxRps":  9810.5,
+    "cvPercent":  1.06,
+    "stability":  "stable",
+    "medianP50ms":  0.9,
+    "medianP95ms":  1.8,
+    "medianP99ms":  2.06,
+    "maxErrorsPct":  0
+}

@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "node-native",
+    "version":  "22.19.0",
+    "runtime":  "node 22 (bookworm-slim), http module",
+    "databaseDriver":  "pg 8 (node-postgres), pool max 16",
+    "validationFacility":  "manual JSON.parse + explicit checks",
+    "buildCommand":  "npm install --omit=dev",
+    "runCommand":  "node server.js",
+    "notes":  "Control adapter, not a competitor. Separates Node runtime cost from Express framework cost. Same contract, same DB path, zero framework layer.",
+    "serialization":  "JSON.stringify of an object literal written in canonical order (insertion order is the guarantee), sent as application/json; charset=utf-8.",
+    "workerModel":  "one Node process, single event loop, node http module; pg pool max 16."
+}

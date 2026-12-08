@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "52.44%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "182.6MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "312MB / 465MB",
+        "PIDs":  "37",
+        "target":  "bench-python-django-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "15.50%",
+        "Container":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50",
+        "ID":  "122110c79ffc",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.766MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50",
+        "NetIO":  "1.69MB / 1.12MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "100.15%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "181.3MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "314MB / 468MB",
+        "PIDs":  "37",
+        "target":  "bench-python-django-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "15.38%",
+        "Container":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50",
+        "ID":  "122110c79ffc",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.59MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50",
+        "NetIO":  "4.61MB / 3.01MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105801Z-python-django-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "13MB / 0B",
+        "CPUPerc":  "100.31%",
+        "Container":  "bench-python-django-1",
+        "ID":  "5b4f25158bf1",
+        "MemPerc":  "0.57%",
+        "MemUsage":  "181.5MiB / 31.31GiB",
+        "Name":  "bench-python-django-1",
+        "NetIO":  "316MB / 471MB",
+        "PIDs":  "37",
+        "target":  "bench-python-django-1"
+    }
+]

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T073307Z-laravel-php-w1-minimal-c100",
+    "framework":  "laravel-php",
+    "workload":  "w1-minimal",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  1783.9,
+    "meanRps":  1748.6,
+    "minRps":  1584.8,
+    "maxRps":  1848.3,
+    "cvPercent":  5.5,
+    "stability":  "unstable",
+    "medianP50ms":  44.05,
+    "medianP95ms":  127.81,
+    "medianP99ms":  174.97,
+    "maxErrorsPct":  0
+}

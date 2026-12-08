@@ -1,0 +1,12 @@
+{
+  "framework": "javalin",
+  "version": "6.4.0",
+  "runtime": "OpenJDK 21 (eclipse-temurin:21-jre), embedded Jetty 11",
+  "databaseDriver": "plain JDBC over HikariCP 6.2.1, PostgreSQL driver 42.7.4, maximum-pool-size=PG_POOL_MAX default 16",
+  "validationFacility": "manual Jackson tree parse + explicit checks, so a malformed body answers 422 instead of Javalin's default 400",
+  "serialization": "Jackson ObjectMapper with ORDER_MAP_ENTRIES_BY_KEYS, written via ctx.result(byte[]) with Content-Type application/json; charset=utf-8",
+  "buildCommand": "mvn -B -DskipTests package (shade plugin, multi-stage: maven:3.9-eclipse-temurin-21)",
+  "runCommand": "java -jar app.jar",
+  "workerModel": "Jetty thread pool, blocking JDBC per request",
+  "notes": "Javalin is the minimal-terminology counterpart to Spring Boot in the Java group: same JDK, same driver, same pool, no Spring context. That keeps the Java comparison about the framework layer rather than about the runtime."
+}

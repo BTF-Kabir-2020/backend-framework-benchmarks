@@ -1,0 +1,46 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "139.95%",
+        "Container":  "bench-axum-1",
+        "ID":  "258fe4006a78",
+        "MemPerc":  "0.10%",
+        "MemUsage":  "31.36MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "8.7GB / 8.76GB",
+        "PIDs":  "17"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "394.88%",
+        "Container":  "bench-axum-1",
+        "ID":  "258fe4006a78",
+        "MemPerc":  "0.10%",
+        "MemUsage":  "30.68MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "8.72GB / 8.78GB",
+        "PIDs":  "17"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "384.31%",
+        "Container":  "bench-axum-1",
+        "ID":  "258fe4006a78",
+        "MemPerc":  "0.09%",
+        "MemUsage":  "29.94MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "8.74GB / 8.79GB",
+        "PIDs":  "17"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-axum-1",
+        "ID":  "258fe4006a78",
+        "MemPerc":  "0.09%",
+        "MemUsage":  "29.37MiB / 31.31GiB",
+        "Name":  "bench-axum-1",
+        "NetIO":  "8.74GB / 8.8GB",
+        "PIDs":  "17"
+    }
+]

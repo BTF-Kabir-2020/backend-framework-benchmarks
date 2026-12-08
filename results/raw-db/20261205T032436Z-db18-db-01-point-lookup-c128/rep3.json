@@ -1,0 +1,35 @@
+﻿{
+  "workload": "db-01-point-lookup",
+  "kind": "single",
+  "concurrency": 128,
+  "durationSeconds": 10,
+  "warmupSeconds": 3,
+  "preparedStatements": true,
+  "completedOps": 566953,
+  "failedOps": 0,
+  "requestsPerSec": 56490.2,
+  "latencyMs": {
+    "max": 73.562,
+    "mean": 1.729,
+    "min": 0.132,
+    "p50": 1.458,
+    "p95": 4.046,
+    "p99": 6.517
+  },
+  "latencySamples": 566953,
+  "errors": [
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)",
+    "connect: failed to connect to `user=bench database=bench`:\n\t172.30.0.4:5432 (db18): tls error: server refused TLS connection\n\t172.30.0.4:5432 (db18): server error: FATAL: sorry, too many clients already (SQLSTATE 53300)"
+  ],
+  "engineVersion": "PostgreSQL 18.6 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "startedUtc": "2026-12-05T03:25:05Z",
+  "endedUtc": "2026-12-05T03:25:18Z"
+}

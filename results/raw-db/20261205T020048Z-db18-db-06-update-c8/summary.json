@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T020048Z-db18-db-06-update-c8",
+    "engine":  "db18",
+    "workload":  "db-06-update",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  6000000,
+    "medianRps":  17802.7,
+    "meanRps":  17854.1,
+    "minRps":  17396.7,
+    "maxRps":  18362.8,
+    "cvPercent":  2.72,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.329,
+    "medianP95ms":  0.817,
+    "medianP99ms":  2.725
+}

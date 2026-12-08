@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T000635Z-python-fastapi-w3-items-42-c50",
+    "framework":  "python-fastapi",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  1725.5,
+    "meanRps":  1715,
+    "minRps":  1583.8,
+    "maxRps":  1830.7,
+    "cvPercent":  5.05,
+    "stability":  "unstable",
+    "medianP50ms":  30.52,
+    "medianP95ms":  46.38,
+    "medianP99ms":  65.67,
+    "maxErrorsPct":  0
+}

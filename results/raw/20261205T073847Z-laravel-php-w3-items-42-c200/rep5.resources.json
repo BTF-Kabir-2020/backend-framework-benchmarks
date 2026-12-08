@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "601.94%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186.5MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "182MB / 233MB",
+        "PIDs":  "81"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "923.59%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.59%",
+        "MemUsage":  "189.1MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "184MB / 235MB",
+        "PIDs":  "82"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "911.64%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.59%",
+        "MemUsage":  "189MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "186MB / 236MB",
+        "PIDs":  "82"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "868.94%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.59%",
+        "MemUsage":  "189.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "187MB / 238MB",
+        "PIDs":  "82"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "861.58%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.59%",
+        "MemUsage":  "189.4MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "189MB / 240MB",
+        "PIDs":  "82"
+    },
+    {
+        "BlockIO":  "442kB / 4.1kB",
+        "CPUPerc":  "494.57%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.58%",
+        "MemUsage":  "186.2MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "190MB / 241MB",
+        "PIDs":  "82"
+    }
+]

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T071921Z-node-native-w3-items-42-c100",
+    "framework":  "node-native",
+    "workload":  "w3-items-42",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  4281.1,
+    "meanRps":  4269.7,
+    "minRps":  4158.3,
+    "maxRps":  4342.9,
+    "cvPercent":  1.42,
+    "stability":  "stable",
+    "medianP50ms":  22.48,
+    "medianP95ms":  25.08,
+    "medianP99ms":  31.66,
+    "maxErrorsPct":  0
+}

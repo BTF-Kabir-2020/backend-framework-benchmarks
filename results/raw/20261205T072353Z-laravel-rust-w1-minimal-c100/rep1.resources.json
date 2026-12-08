@@ -1,0 +1,79 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "237.27%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.31MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "526MB / 8.3GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "895.16%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "14.93MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "560MB / 8.84GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "872.37%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.4MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "596MB / 9.4GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "882.32%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "15.03MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "632MB / 9.97GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "912.13%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.05%",
+        "MemUsage":  "14.89MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "668MB / 10.5GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "501.62%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "11.95MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "696MB / 11GB",
+        "PIDs":  "18"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-laravel-rust-1",
+        "ID":  "e45ad851b807",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "11.94MiB / 31.31GiB",
+        "Name":  "bench-laravel-rust-1",
+        "NetIO":  "696MB / 11GB",
+        "PIDs":  "18"
+    }
+]

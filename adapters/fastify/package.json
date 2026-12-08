@@ -1,0 +1,11 @@
+{
+  "name": "bench-fastify",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fastify adapter for the independent backend framework benchmark",
+  "dependencies": {
+    "fastify": "5.12.8",
+    "pg": "8.23.1"
+  }
+}

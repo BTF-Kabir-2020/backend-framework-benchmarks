@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T235857Z-spring-boot-w3-items-42-c50",
+    "framework":  "spring-boot",
+    "workload":  "w3-items-42",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  20738.8,
+    "meanRps":  20811.4,
+    "minRps":  20185.1,
+    "maxRps":  22079.3,
+    "cvPercent":  3.32,
+    "stability":  "stable",
+    "medianP50ms":  2.07,
+    "medianP95ms":  5.02,
+    "medianP99ms":  7.6,
+    "maxErrorsPct":  0
+}

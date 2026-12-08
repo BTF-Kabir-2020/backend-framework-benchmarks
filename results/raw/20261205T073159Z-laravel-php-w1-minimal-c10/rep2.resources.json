@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "896.69%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.27%",
+        "MemUsage":  "87.98MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "7.47MB / 11.1MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "1012.50%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "88.43MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "8.13MB / 12.1MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "993.14%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "88.25MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "8.78MB / 13.1MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "985.30%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.28%",
+        "MemUsage":  "88.59MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "9.42MB / 14MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "970.52%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.27%",
+        "MemUsage":  "87.98MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "10.1MB / 15MB",
+        "PIDs":  "37"
+    },
+    {
+        "BlockIO":  "0B / 4.1kB",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-laravel-php-1",
+        "ID":  "3a6d3d53fe62",
+        "MemPerc":  "0.27%",
+        "MemUsage":  "85.52MiB / 31.31GiB",
+        "Name":  "bench-laravel-php-1",
+        "NetIO":  "10.4MB / 15.5MB",
+        "PIDs":  "37"
+    }
+]

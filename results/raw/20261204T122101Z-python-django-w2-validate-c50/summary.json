@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T122101Z-python-django-w2-validate-c50",
+    "framework":  "python-django",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2333,
+    "meanRps":  2334.1,
+    "minRps":  2280.3,
+    "maxRps":  2366.6,
+    "cvPercent":  1.31,
+    "stability":  "stable",
+    "medianP50ms":  21.06,
+    "medianP95ms":  34.73,
+    "medianP99ms":  41.04,
+    "maxErrorsPct":  0
+}

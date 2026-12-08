@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T225653Z-fiber-w1-minimal-c50",
+    "framework":  "fiber",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  14124.5,
+    "meanRps":  13767,
+    "minRps":  12337.7,
+    "maxRps":  14654,
+    "cvPercent":  6.66,
+    "stability":  "unstable",
+    "medianP50ms":  3.46,
+    "medianP95ms":  6.73,
+    "medianP99ms":  8.2,
+    "maxErrorsPct":  0
+}

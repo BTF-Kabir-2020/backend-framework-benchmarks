@@ -1,0 +1,62 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "623.60%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4GB / 4.07GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "463.31%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "38984282a4b2",
+        "MemPerc":  "0.19%",
+        "MemUsage":  "59.4MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "51.7MB / 51.2MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "867.97%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.08GB / 4.15GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "471.75%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "38984282a4b2",
+        "MemPerc":  "0.39%",
+        "MemUsage":  "124.4MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "133MB / 132MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.8MB",
+        "CPUPerc":  "852.11%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.16GB / 4.23GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    }
+]

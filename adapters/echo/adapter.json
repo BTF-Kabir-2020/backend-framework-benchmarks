@@ -1,0 +1,13 @@
+﻿{
+    "framework":  "echo",
+    "version":  "4.16.6",
+    "runtime":  "go 1.26 (static binary, distroless base)",
+    "databaseDriver":  "database/sql over pgx v5.13.0 stdlib, max 64 connections",
+    "validationFacility":  "manual checks after echo.Bind (no validator registered)",
+    "buildCommand":  "go build -trimpath -ldflags=\"-s -w\"",
+    "runCommand":  "/adapter",
+    "serverBinding":  "0.0.0.0:$PORT (default 8080)",
+    "notes":  "net/http based. Banner and port output disabled; no access logger installed.",
+    "serialization":  "encoding/json over response structs: struct field declaration order is the canonical key order.",
+    "workerModel":  "one Go process, net/http server, one goroutine per request; GOMAXPROCS = all logical CPUs."
+}

@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T013846Z-db18-db-04-join-c8",
+    "engine":  "db18",
+    "workload":  "db-04-join",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  12712.1,
+    "meanRps":  12831.8,
+    "minRps":  12649.7,
+    "maxRps":  13133.6,
+    "cvPercent":  2.05,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.6,
+    "medianP95ms":  0.898,
+    "medianP99ms":  1.199
+}

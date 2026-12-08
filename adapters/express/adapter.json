@@ -1,0 +1,12 @@
+﻿{
+    "framework":  "express",
+    "version":  "5.3",
+    "runtime":  "node 22 (bookworm-slim)",
+    "databaseDriver":  "pg 8 (node-postgres), pool max 16",
+    "validationFacility":  "explicit checks in handler (Express has no built-in validation)",
+    "buildCommand":  "npm install --omit=dev",
+    "runCommand":  "node server.js",
+    "notes":  "Single-threaded event loop. Clustered mode is handled by the runner, not by this adapter.",
+    "serialization":  "res.json of object literals written in canonical key order; JSON.stringify preserves insertion order, so the literal order is the guarantee.",
+    "workerModel":  "one Node process, single event loop; async I/O; pg pool max 16."
+}

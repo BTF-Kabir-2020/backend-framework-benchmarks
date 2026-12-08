@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T091415Z-python-fastapi-w1-minimal-c100",
+    "framework":  "python-fastapi",
+    "workload":  "w1-minimal",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  24795.6,
+    "meanRps":  23721.7,
+    "minRps":  19678.6,
+    "maxRps":  25946.7,
+    "cvPercent":  9.19,
+    "stability":  "unstable",
+    "medianP50ms":  3.52,
+    "medianP95ms":  7.65,
+    "medianP99ms":  10.82,
+    "maxErrorsPct":  0
+}

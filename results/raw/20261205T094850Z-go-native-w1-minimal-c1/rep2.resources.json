@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "95.52%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.38MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "16.6MB / 15.6MB",
+        "PIDs":  "10"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "125.05%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.879MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "18.7MB / 17.6MB",
+        "PIDs":  "10"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "125.60%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.08MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "20.8MB / 19.8MB",
+        "PIDs":  "10"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "124.91%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.13MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "22.8MB / 21.8MB",
+        "PIDs":  "10"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "124.00%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.13MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "24.9MB / 23.9MB",
+        "PIDs":  "10"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "20.69%",
+        "Container":  "bench-go-native-1",
+        "ID":  "6ea4923e0b85",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "9.156MiB / 31.31GiB",
+        "Name":  "bench-go-native-1",
+        "NetIO":  "26.1MB / 25.1MB",
+        "PIDs":  "10"
+    }
+]

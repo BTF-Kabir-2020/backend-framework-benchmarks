@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T082346Z-fastify-w3-items-42-c100",
+    "framework":  "fastify",
+    "workload":  "w3-items-42",
+    "concurrency":  100,
+    "repetitions":  5,
+    "medianRps":  1144.5,
+    "meanRps":  1126.6,
+    "minRps":  1049.5,
+    "maxRps":  1155.4,
+    "cvPercent":  3.46,
+    "stability":  "stable",
+    "medianP50ms":  83.29,
+    "medianP95ms":  103.76,
+    "medianP99ms":  127.16,
+    "maxErrorsPct":  0
+}

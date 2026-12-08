@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T120509Z-javalin-w2-validate-c50",
+    "framework":  "javalin",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  10086.2,
+    "meanRps":  10170.4,
+    "minRps":  9782,
+    "maxRps":  10661.4,
+    "cvPercent":  3.01,
+    "stability":  "stable",
+    "medianP50ms":  0.27,
+    "medianP95ms":  15.94,
+    "medianP99ms":  140.26,
+    "maxErrorsPct":  0
+}

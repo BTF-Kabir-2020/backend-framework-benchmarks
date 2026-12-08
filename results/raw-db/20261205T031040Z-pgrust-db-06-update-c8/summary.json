@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T031040Z-pgrust-db-06-update-c8",
+    "engine":  "pgrust",
+    "workload":  "db-06-update",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  0,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  81000000,
+    "medianRps":  1604.7,
+    "meanRps":  1604.6,
+    "minRps":  1592.9,
+    "maxRps":  1616.2,
+    "cvPercent":  0.73,
+    "stability":  "stable",
+    "totalFailedOps":  0,
+    "medianP50ms":  3.878,
+    "medianP95ms":  8.669,
+    "medianP99ms":  42.001
+}

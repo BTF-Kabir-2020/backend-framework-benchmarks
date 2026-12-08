@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T222355Z-node-native-w2-validate-c50",
+    "framework":  "node-native",
+    "workload":  "w2-validate",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  5496.7,
+    "meanRps":  5508.6,
+    "minRps":  5169.4,
+    "maxRps":  5864.2,
+    "cvPercent":  4,
+    "stability":  "stable",
+    "medianP50ms":  8.18,
+    "medianP95ms":  14.52,
+    "medianP99ms":  19.75,
+    "maxErrorsPct":  0
+}

@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T123242Z-astro-w1-minimal-c50",
+    "framework":  "astro",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  2482.2,
+    "meanRps":  2476.1,
+    "minRps":  2447.5,
+    "maxRps":  2499.1,
+    "cvPercent":  0.84,
+    "stability":  "stable",
+    "medianP50ms":  19.47,
+    "medianP95ms":  22.59,
+    "medianP99ms":  30.85,
+    "maxErrorsPct":  0
+}

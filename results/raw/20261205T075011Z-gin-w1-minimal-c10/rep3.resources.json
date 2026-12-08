@@ -1,0 +1,68 @@
+﻿[
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "476.93%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.74MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "233MB / 241MB",
+        "PIDs":  "23"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "621.28%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.88MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "247MB / 255MB",
+        "PIDs":  "23"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "619.01%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.54MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "261MB / 270MB",
+        "PIDs":  "23"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "612.51%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "13.23MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "275MB / 284MB",
+        "PIDs":  "23"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "608.41%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.04%",
+        "MemUsage":  "12.2MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "289MB / 299MB",
+        "PIDs":  "23"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "0.00%",
+        "Container":  "bench-gin-1",
+        "ID":  "caedda53ac12",
+        "MemPerc":  "0.03%",
+        "MemUsage":  "10.32MiB / 31.31GiB",
+        "Name":  "bench-gin-1",
+        "NetIO":  "295MB / 305MB",
+        "PIDs":  "23"
+    }
+]

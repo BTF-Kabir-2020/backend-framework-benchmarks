@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T075704Z-gin-w3-items-42-c200",
+    "framework":  "gin",
+    "workload":  "w3-items-42",
+    "concurrency":  200,
+    "repetitions":  5,
+    "medianRps":  23078.1,
+    "meanRps":  23047.4,
+    "minRps":  22633.1,
+    "maxRps":  23558,
+    "cvPercent":  1.35,
+    "stability":  "stable",
+    "medianP50ms":  7.02,
+    "medianP95ms":  20.66,
+    "medianP99ms":  30.06,
+    "maxErrorsPct":  0
+}

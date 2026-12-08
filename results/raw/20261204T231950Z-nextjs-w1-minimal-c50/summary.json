@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261204T231950Z-nextjs-w1-minimal-c50",
+    "framework":  "nextjs",
+    "workload":  "w1-minimal",
+    "concurrency":  50,
+    "repetitions":  5,
+    "medianRps":  721.1,
+    "meanRps":  711.3,
+    "minRps":  584.6,
+    "maxRps":  784,
+    "cvPercent":  9.48,
+    "stability":  "unstable",
+    "medianP50ms":  64.42,
+    "medianP95ms":  81.44,
+    "medianP99ms":  101.18,
+    "maxErrorsPct":  0
+}

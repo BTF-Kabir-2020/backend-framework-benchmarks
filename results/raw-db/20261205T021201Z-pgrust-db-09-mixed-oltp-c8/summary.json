@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T021201Z-pgrust-db-09-mixed-oltp-c8",
+    "engine":  "pgrust",
+    "workload":  "db-09-mixed-oltp",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  6526.7,
+    "meanRps":  6555.6,
+    "minRps":  6017.7,
+    "maxRps":  7122.4,
+    "cvPercent":  8.43,
+    "stability":  "unstable",
+    "totalFailedOps":  0,
+    "medianP50ms":  0.241,
+    "medianP95ms":  4.65,
+    "medianP99ms":  9.936
+}

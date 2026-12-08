@@ -1,0 +1,86 @@
+﻿[
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "315.00%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.08%",
+        "MemUsage":  "1.276GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.18GB / 4.25GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "469.82%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "905b7badb42f",
+        "MemPerc":  "0.17%",
+        "MemUsage":  "53.16MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "44.7MB / 44.3MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "877.14%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.26GB / 4.34GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "466.97%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "905b7badb42f",
+        "MemPerc":  "0.37%",
+        "MemUsage":  "118.7MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "128MB / 127MB",
+        "PIDs":  "17",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "875.93%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.07%",
+        "MemUsage":  "1.275GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.34GB / 4.42GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    },
+    {
+        "BlockIO":  "0B / 0B",
+        "CPUPerc":  "261.31%",
+        "Container":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "ID":  "905b7badb42f",
+        "MemPerc":  "0.91%",
+        "MemUsage":  "291.3MiB / 31.31GiB",
+        "Name":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50",
+        "NetIO":  "197MB / 195MB",
+        "PIDs":  "9",
+        "target":  "bench-load-20261205T105017Z-javalin-w1-minimal-c50"
+    },
+    {
+        "BlockIO":  "0B / 18.9MB",
+        "CPUPerc":  "0.10%",
+        "Container":  "bench-javalin-1",
+        "ID":  "4d07afe66cc7",
+        "MemPerc":  "4.06%",
+        "MemUsage":  "1.273GiB / 31.31GiB",
+        "Name":  "bench-javalin-1",
+        "NetIO":  "4.36GB / 4.44GB",
+        "PIDs":  "152",
+        "target":  "bench-javalin-1"
+    }
+]

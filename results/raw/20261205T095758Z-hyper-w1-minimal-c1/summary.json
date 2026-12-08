@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T095758Z-hyper-w1-minimal-c1",
+    "framework":  "hyper",
+    "workload":  "w1-minimal",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  6783,
+    "meanRps":  6772.5,
+    "minRps":  6699.8,
+    "maxRps":  6878.9,
+    "cvPercent":  0.95,
+    "stability":  "stable",
+    "medianP50ms":  0.14,
+    "medianP95ms":  0.2,
+    "medianP99ms":  0.27,
+    "maxErrorsPct":  0
+}

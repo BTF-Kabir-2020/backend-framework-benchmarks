@@ -1,0 +1,17 @@
+﻿{
+    "runId":  "20261205T072614Z-laravel-rust-w3-items-42-c1",
+    "framework":  "laravel-rust",
+    "workload":  "w3-items-42",
+    "concurrency":  1,
+    "repetitions":  5,
+    "medianRps":  4172.7,
+    "meanRps":  4166.6,
+    "minRps":  4056.6,
+    "maxRps":  4244.5,
+    "cvPercent":  1.53,
+    "stability":  "stable",
+    "medianP50ms":  0.22,
+    "medianP95ms":  0.3,
+    "medianP99ms":  0.45,
+    "maxErrorsPct":  0
+}

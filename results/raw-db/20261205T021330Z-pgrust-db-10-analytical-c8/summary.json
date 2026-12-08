@@ -1,0 +1,23 @@
+﻿{
+    "runId":  "20261205T021330Z-pgrust-db-10-analytical-c8",
+    "engine":  "pgrust",
+    "workload":  "db-10-analytical",
+    "concurrency":  8,
+    "reps":  3,
+    "durationSeconds":  10,
+    "warmupSeconds":  3,
+    "cpuMode":  "all-core",
+    "cpuSet":  "0-15",
+    "prepared":  true,
+    "writeBase":  0,
+    "medianRps":  14.7,
+    "meanRps":  14.6,
+    "minRps":  13.7,
+    "maxRps":  15.4,
+    "cvPercent":  5.85,
+    "stability":  "unstable",
+    "totalFailedOps":  0,
+    "medianP50ms":  521.838,
+    "medianP95ms":  682.873,
+    "medianP99ms":  703.516
+}
